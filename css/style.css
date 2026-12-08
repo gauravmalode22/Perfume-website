@@ -282,7 +282,12 @@ header{
     min-height: calc(100vh - 80px);
     overflow: hidden;
 }
-
+.search_container,
+.wishlist_container,
+.profile_container,
+.cart_container {
+  position: relative;
+}
 .hero_container {
     min-height: calc(100vh - 80px);
 
