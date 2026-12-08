@@ -1,80 +1,102 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Perfume Store</title>
-<script src="../js/lucide.min.js" defer></script>
-<script src="../js/script.js" defer></script>
-</head>
+  <meta name="description" content="Discover fragrances at Scenta and find a scent that feels like you.">
+  <meta name="theme-color" content="#e2f1e4">
+
+  <title>Scenta | Find Your Signature Scent</title>
 
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/lucide.min.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
 
-  
 <body>
-  <!-- Header section starts from here  -->
   <header>
-
     <div class="container">
-
       <div class="header_container">
 
-        <a href="index.html" class="logo_container">
-          <img src="assets/icons/mainwebsitelogo.png" alt="website_logo">
+        <a href="index.html" class="logo_container" aria-label="Scenta home">
+          <img src="assets/icons/mainwebsitelogo.png" alt="">
           <span class="website_name">Scenta</span>
         </a>
 
-        <nav class="nevigation_container">
+        <nav class="nevigation_container" aria-label="Main navigation">
           <ul>
-            <li><a href="">Home</a></li>
-            <li><a href="">Shop</a></li>
-            <li><a href="">Collections</a></li>
-            <li><a href="">About</a></li>
-            <li><a href="">Contact</a></li>            
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="pages/shop.html">Shop</a></li>
+            <li><a href="pages/collection.html">Collections</a></li>
+            <li><a href="pages/about.html">About</a></li>
+            <li><a href="pages/contact.html">Contact</a></li>
           </ul>
         </nav>
+
         <div class="action_container">
           <div class="search_container">
-             <!-- we are using lucid icons in nav  -->
-            <button type="button" aria-label="Search">
+            <button
+              class="search_toggle"
+              type="button"
+              aria-label="Open search"
+              aria-expanded="false"
+              aria-controls="site-search">
               <i data-lucide="search"></i>
             </button>
           </div>
+
           <div class="wishlist_container">
             <button type="button" aria-label="Wishlist">
               <i data-lucide="heart"></i>
             </button>
           </div>
+
           <div class="profile_container">
             <button type="button" aria-label="Profile">
               <i data-lucide="user"></i>
             </button>
           </div>
+
           <div class="cart_container">
             <button type="button" aria-label="Shopping cart">
               <i data-lucide="shopping-cart"></i>
             </button>
           </div>
         </div>
-        <button class="three_lines_menu_button" type="button" aria-label="Open menu" aria-expanded="false">
+
+        <button
+          class="three_lines_menu_button"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false">
           <i data-lucide="menu"></i>
         </button>
       </div>
+
+      <form class="search_panel" id="site-search" role="search" hidden>
+        <input
+          id="product-search"
+          type="search"
+          placeholder="Search fragrances…"
+          aria-label="Search fragrances">
+        <p class="search_feedback" aria-live="polite"></p>
+      </form>
+
       <nav class="mobile_hover_response_menu" aria-label="Mobile navigation">
         <ul class="mobile_nav_list">
           <li><a href="index.html">Home</a></li>
-          <li><a href="">Shop</a></li>
-          <li><a href="">Collections</a></li>
-          <li><a href="">About</a></li>
-          <li><a href="">Contact</a></li>
+          <li><a href="pages/shop.html">Shop</a></li>
+          <li><a href="pages/collection.html">Collections</a></li>
+          <li><a href="pages/about.html">About</a></li>
+          <li><a href="pages/contact.html">Contact</a></li>
         </ul>
+
         <div class="mobile_menu_actions">
-          <a href="">
+          <a href="#best-sellers-title">
             <i data-lucide="heart"></i>
             <span>Wishlist</span>
           </a>
-          <a href="">
+          <a href="pages/Sign.html">
             <i data-lucide="user"></i>
             <span>Profile</span>
           </a>
@@ -82,19 +104,16 @@
       </nav>
     </div>
   </header>
+
   <main>
     <section class="product_image_and_product_description">
-
       <div class="container">
-
         <div class="hero_container">
-
           <div class="hero_content">
-
-            <p class="hero_subtitle">Discover Your Signature Scent</p>
+            <p class="hero_subtitle">Discover your signature scent</p>
 
             <h1 class="hero_title">
-              Fragrance That Feels Like You
+              Fragrance that feels like you.
             </h1>
 
             <p class="hero_description">
@@ -102,65 +121,134 @@
               everyday story.
             </p>
 
-            <a href="" class="hero_button">
-              Explore Collection
+            <a href="pages/collection.html" class="hero_button">
+              Explore the collection
             </a>
-
           </div>
 
           <div class="hero_image_container">
-
-            <img src="assets/images/mainpagebackimg.jpg" alt="Scenta fragrance collection">
-
+            <img
+              src="assets/images/mainpagebackimg.jpg"
+              alt="Scenta fragrance collection">
           </div>
-
         </div>
-
       </div>
-
     </section>
 
+    <section class="scent_families" aria-labelledby="scent-families-title">
+      <div class="container">
+        <div class="section_heading">
+          <p class="section_subtitle">Explore by scent</p>
+          <h2 class="section_title" id="scent-families-title">
+            Find your fragrance mood
+          </h2>
+        </div>
+
+        <div class="scent_family_grid">
+          <article class="scent_family_card scent_family_fresh">
+            <span>01</span>
+            <h3>Fresh &amp; bright</h3>
+            <p>Citrus and clean notes for a lighter feel.</p>
+          </article>
+
+          <article class="scent_family_card scent_family_floral">
+            <span>02</span>
+            <h3>Soft &amp; floral</h3>
+            <p>Expressive floral notes with a graceful touch.</p>
+          </article>
+
+          <article class="scent_family_card scent_family_warm">
+            <span>03</span>
+            <h3>Warm &amp; woody</h3>
+            <p>Rich, comforting notes with extra depth.</p>
+          </article>
+        </div>
+
+        <a href="pages/collection.html" class="scent_family_link">
+          Explore all fragrances
+        </a>
+      </div>
+    </section>
+
+    <section class="product_grid_section" aria-labelledby="best-sellers-title">
+      <div class="container">
+        <div class="section_heading">
+          <p class="section_subtitle">Our collection</p>
+          <h2 class="section_title" id="best-sellers-title">Best sellers</h2>
+        </div>
+
+        <div class="product_grid">
+          <article class="product_card">
+            <div class="product_image_wrapper">
+              <img
+                src="assets/images/product1.jpg"
+                alt="Amber Noir perfume bottle">
+
+              <button
+                type="button"
+                class="wishlist_toggle"
+                aria-label="Add to wishlist">
+                <i data-lucide="heart"></i>
+              </button>
+            </div>
+
+            <div class="product_info">
+              <h3 class="product_name">Amber Noir</h3>
+              <p class="product_category">Eau de Parfum</p>
+
+              <div class="product_footer">
+                <span class="product_price">₹2,499</span>
+
+                <button
+                  type="button"
+                  class="add_to_cart_btn"
+                  aria-label="Add Amber Noir to cart">
+                  <i data-lucide="shopping-cart"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="brand_story">
+      <div class="container brand_story_inner">
+        <p class="brand_story_label">The Scenta point of view</p>
+
+        <div>
+          <h2>A fragrance should feel like it belongs to you.</h2>
+          <p>
+            Discover scents for the moments, moods, and memories that make
+            your story personal.
+          </p>
+          <a href="pages/about.html" class="brand_story_link">
+            Discover our story
+          </a>
+        </div>
+      </div>
+    </section>
   </main>
-  <section class="product_grid_section">
-  <div class="container">
 
-    <div class="section_heading">
-      <p class="section_subtitle">Our Collection</p>
-      <h2 class="section_title">Best Sellers</h2>
+  <footer class="site_footer">
+    <div class="container footer_container">
+      <a href="index.html" class="footer_brand">Scenta</a>
+
+      <p class="footer_tagline">
+        Discover a fragrance that feels like you.
+      </p>
+
+      <nav class="footer_links" aria-label="Footer navigation">
+        <a href="pages/shop.html">Shop</a>
+        <a href="pages/collection.html">Collections</a>
+        <a href="pages/about.html">About</a>
+        <a href="pages/contact.html">Contact</a>
+      </nav>
+
+      <p class="footer_copyright">
+        &copy; 2026 Scenta. All rights reserved.
+      </p>
     </div>
-
-    <div class="product_grid">
-
-      <article class="product_card">
-        <div class="product_image_wrapper">
-          <img src="assets/images/product1.jpg" alt="Amber Noir perfume bottle">
-          <button type="button" class="wishlist_toggle" aria-label="Add to wishlist">
-            <i data-lucide="heart"></i>
-          </button>
-        </div>
-        <div class="product_info">
-          <h3 class="product_name">Amber Noir</h3>
-          <p class="product_category">Eau de Parfum</p>
-          <div class="product_footer">
-            <span class="product_price">₹2,499</span>
-            <button type="button" class="add_to_cart_btn" aria-label="Add to cart">
-              <i data-lucide="shopping-cart"></i>
-            </button>
-          </div>
-        </div>
-      </article>
-
-      <!-- Repeat .product_card for each product -->
-
-    </div>
-  
-  </div>
-</section>
-  <footer>
-
   </footer>
-<!-- Javascript section -->
-
 </body>
-
 </html>
