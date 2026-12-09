@@ -1,0 +1,141 @@
+.about_hero {
+  padding: 70px 0;
+  background: #e2f1e4;
+}
+
+.about_hero_inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 50px;
+}
+
+.about_hero_text h1 {
+  max-width: 620px;
+  margin: 12px 0 18px;
+  color: #28231f;
+  font-size: clamp(2.4rem, 5vw, 4.5rem);
+  line-height: 1.08;
+}
+
+.about_hero_text > p:not(.section_subtitle) {
+  max-width: 540px;
+  margin-bottom: 26px;
+  color: #625b53;
+  line-height: 1.8;
+}
+
+.about_hero_image {
+  overflow: hidden;
+  min-height: 380px;
+  border-radius: 180px 180px 12px 12px;
+  background: #eee8df;
+}
+
+.about_hero_image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 380px;
+  object-fit: cover;
+}
+
+.about_story {
+  padding: 90px 0;
+}
+
+.about_story_inner {
+  display: grid;
+  grid-template-columns: 0.7fr 1.3fr;
+  gap: 50px;
+}
+
+.about_story_inner h2 {
+  max-width: 700px;
+  margin: 0 0 20px;
+  color: #28231f;
+  font-size: clamp(2rem, 4vw, 3.3rem);
+  line-height: 1.15;
+}
+
+.about_story_inner div p {
+  max-width: 700px;
+  color: #625b53;
+  line-height: 1.8;
+}
+
+.about_values {
+  padding: 75px 0;
+  background: #faf8f4;
+}
+
+.about_values .section_heading {
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.about_values_grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.about_value_card {
+  padding: 28px;
+  border: 1px solid #e8e1d8;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.about_value_card span {
+  color: #987b5d;
+  font-size: 0.9rem;
+}
+
+.about_value_card h3 {
+  margin: 22px 0 10px;
+  color: #28231f;
+  font-size: 1.25rem;
+}
+
+.about_value_card p {
+  margin: 0;
+  color: #625b53;
+  line-height: 1.7;
+}
+
+.about_cta {
+  padding: 75px 20px;
+  text-align: center;
+}
+
+.about_cta h2 {
+  margin: 10px 0 24px;
+  color: #28231f;
+  font-size: clamp(2rem, 4vw, 3.2rem);
+}
+
+@media (max-width: 760px) {
+  .about_hero_inner,
+  .about_story_inner {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .about_hero {
+    padding: 50px 0;
+  }
+
+  .about_hero_image,
+  .about_hero_image img {
+    min-height: 280px;
+  }
+
+  .about_story {
+    padding: 60px 0;
+  }
+
+  .about_values_grid {
+    grid-template-columns: 1fr;
+  }
+}

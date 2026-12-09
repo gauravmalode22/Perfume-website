@@ -97,4 +97,41 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   refreshIcons();
+  // Wishlist buttons
+document.querySelectorAll(".wishlist_toggle").forEach(function (button) {
+  button.setAttribute("aria-pressed", "false");
+
+  button.addEventListener("click", function () {
+    const added = button.getAttribute("aria-pressed") !== "true";
+
+    button.setAttribute("aria-pressed", String(added));
+    button.setAttribute(
+      "aria-label",
+      added ? "Remove from wishlist" : "Add to wishlist"
+    );
+  });
+});
+
+// Simple cart count for this page
+const cartButton = document.querySelector(".cart_container button");
+let cartCount = 0;
+let cartBadge;
+
+if (cartButton) {
+  cartBadge = document.createElement("span");
+  cartBadge.className = "cart_count_badge";
+  cartBadge.hidden = true;
+  cartButton.appendChild(cartBadge);
+}
+
+document.querySelectorAll(".add_to_cart_btn").forEach(function (button) {
+  button.addEventListener("click", function () {
+    cartCount++;
+
+    if (cartBadge) {
+      cartBadge.textContent = cartCount;
+      cartBadge.hidden = false;
+    }
+  });
+});
 });

@@ -1,159 +1,181 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>About | Scenta</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --mist:#F4EEF3; --plum:#2C2234; --violet:#7A5C99; --gold:#B8924A; --rose:#E7D6E0; --white:#fff;
-    --serif:"Cormorant Garamond",Georgia,serif; --sans:"Jost",system-ui,sans-serif;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{font-family:var(--sans);background:var(--mist);color:var(--plum);line-height:1.7}
-  a{color:inherit;text-decoration:none}
-  :focus-visible{outline:2px solid var(--violet);outline-offset:3px}
-  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about Scenta and our approach to finding a fragrance that feels personal.">
+  <meta name="theme-color" content="#e2f1e4">
 
+  <title>About Scenta</title>
 
-  /* Header */
-  header{border-bottom:1px solid var(--rose)}
-  .bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:20px 24px;max-width:1080px;margin:0 auto}
-  .logo{font-family:var(--serif);font-size:30px;font-weight:600;letter-spacing:.04em}
-  nav{display:flex;gap:28px;flex-wrap:wrap}
-  nav a{font-size:15px;padding-bottom:2px;border-bottom:1px solid transparent}
-  nav a:hover,nav a[aria-current]{border-color:var(--gold)}
-
-  /* Hero */
-  .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center;padding:88px 0 72px}
-  .hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(40px,6vw,72px);line-height:1.05}
-  .hero p{max-width:46ch;margin-top:24px;font-size:18px}
-  .bottle{justify-self:center;position:relative;width:180px;height:300px}
-  .bottle .cap{position:absolute;left:62px;top:0;width:56px;height:46px;background:var(--gold);border-radius:6px 6px 2px 2px}
-  .bottle .neck{position:absolute;left:74px;top:46px;width:32px;height:22px;background:var(--plum)}
-  .bottle .glass{position:absolute;left:0;top:68px;width:180px;height:232px;border-radius:18px;
-    background:linear-gradient(160deg,var(--rose) 0%,#C9A9D6 55%,var(--violet) 100%);
-    box-shadow:inset 0 0 0 2px rgba(255,255,255,.55);display:grid;place-items:center}
-  .bottle .label{font-family:var(--serif);font-size:22px;letter-spacing:.2em;color:var(--plum);
-    border:1px solid var(--plum);padding:14px 16px;background:rgba(255,255,255,.6)}
-
-  /* Story */
-  .story{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;padding:64px 0;border-top:1px solid var(--rose)}
-  .story h2,.notes h2,.cta h2{font-family:var(--serif);font-weight:500;font-size:clamp(30px,4vw,44px);line-height:1.15}
-  .story p+p{margin-top:16px}
-
-  /* Notes: the page structured like a fragrance */
-  .notes{padding:64px 0}
-  .notes>p{max-width:56ch;margin-top:12px}
-  .pyramid{margin-top:40px;display:grid;gap:0;border-left:2px solid var(--gold)}
-  .note{display:grid;grid-template-columns:200px 1fr;gap:32px;padding:28px 0 28px 28px;border-bottom:1px solid var(--rose)}
-  .note:last-child{border-bottom:0}
-  .note h3{font-family:var(--serif);font-size:26px;font-weight:600;line-height:1.2}
-  .note small{display:block;font-size:14px;color:var(--violet)}
-
-  /* Facts */
-  .facts{background:var(--plum);color:var(--mist);padding:56px 0}
-  .facts ul{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
-  .facts li{font-size:16px}
-  .facts b{display:block;font-family:var(--serif);font-size:30px;font-weight:500;color:var(--rose)}
-
-  /* CTA */
-  .cta{text-align:center;padding:88px 0}
-  .cta p{margin:12px auto 28px;max-width:44ch}
-  .btn{display:inline-block;background:var(--violet);color:var(--white);padding:14px 32px;border-radius:999px;font-weight:500;transition:background .2s}
-  .btn:hover{background:var(--plum)}
-
-  footer{border-top:1px solid var(--rose);padding:28px 0;font-size:14px}
-  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
-
-  @media(max-width:760px){
-    .hero,.story{grid-template-columns:1fr;gap:32px}
-    .hero{padding:48px 0}
-    .note{grid-template-columns:1fr;gap:6px}
-    .facts ul{grid-template-columns:1fr}
-  }
-  @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-</style>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/about.css">
+  <script src="../js/lucide.min.js" defer></script>
+  <script src="../js/script.js" defer></script>
 </head>
+
 <body>
+  <header>
+    <div class="container">
+      <div class="header_container">
+        <a href="../index.html" class="logo_container" aria-label="Scenta home">
+          <img src="../assets/icons/mainwebsitelogo.png" alt="">
+          <span class="website_name">Scenta</span>
+        </a>
 
-<header>
-  <div class="bar">
-    <a href="index.html" class="logo">Scenta</a>
-    <nav aria-label="Main">
-      <a href="index.html">Home</a>
-      <a href="shop.html">Shop</a>
-      <a href="about.html" aria-current="page">About</a>
-      <a href="contact.html">Contact</a>
-    </nav>
-  </div>
-</header>
+        <nav class="nevigation_container" aria-label="Main navigation">
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="collection.html">Collections</a></li>
+            <li><a href="about.html" aria-current="page">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
 
-<main>
-  <section class="wrap hero">
-    <div>
-      <h1>Fragrance that stays with you after you leave the room.</h1>
-      <p>Scenta is a perfume store for people who choose scent the way they choose words: carefully, and to say something true about themselves.</p>
+        <div class="action_container">
+          <div class="search_container">
+            <button class="search_toggle" type="button" aria-label="Open search"
+              aria-expanded="false" aria-controls="site-search">
+              <i data-lucide="search"></i>
+            </button>
+          </div>
+          <div class="wishlist_container">
+            <button type="button" aria-label="Wishlist">
+              <i data-lucide="heart"></i>
+            </button>
+          </div>
+          <div class="profile_container">
+            <button type="button" aria-label="Profile">
+              <i data-lucide="user"></i>
+            </button>
+          </div>
+          <div class="cart_container">
+            <button type="button" aria-label="Shopping cart">
+              <i data-lucide="shopping-cart"></i>
+            </button>
+          </div>
+        </div>
+
+        <button class="three_lines_menu_button" type="button"
+          aria-label="Open menu" aria-expanded="false">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+
+      <form class="search_panel" id="site-search" role="search" hidden>
+        <input id="product-search" type="search"
+          placeholder="Search fragrances..." aria-label="Search fragrances">
+        <p class="search_feedback" aria-live="polite"></p>
+      </form>
+
+      <nav class="mobile_hover_response_menu" aria-label="Mobile navigation">
+        <ul class="mobile_nav_list">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="collection.html">Collections</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="mobile_menu_actions">
+          <a href="shop.html"><i data-lucide="heart"></i><span>Wishlist</span></a>
+          <a href="Sign.html"><i data-lucide="user"></i><span>Profile</span></a>
+        </div>
+      </nav>
     </div>
-    <div class="bottle" role="img" aria-label="Illustration of a Scenta perfume bottle">
-      <div class="cap"></div><div class="neck"></div>
-      <div class="glass"><span class="label">SCENTA</span></div>
+  </header>
+
+  <main>
+    <section class="about_hero">
+      <div class="container about_hero_inner">
+        <div class="about_hero_text">
+          <p class="section_subtitle">A little about us</p>
+          <h1>Fragrance is personal. Finding yours should be too.</h1>
+          <p>
+            Scenta brings together fragrances for different moods, moments,
+            and preferences, so you can explore and choose what feels right
+            for you.
+          </p>
+          <a class="hero_button" href="collection.html">Explore our collections</a>
+        </div>
+
+        <div class="about_hero_image">
+          <img src="../assets/images/mainpagebackimg.jpg"
+            alt="Fragrance bottles from the Scenta collection">
+        </div>
+      </div>
+    </section>
+
+    <section class="about_story">
+      <div class="container about_story_inner">
+        <p class="section_subtitle">The Scenta idea</p>
+        <div>
+          <h2>A scent can become part of your story.</h2>
+          <p>
+            The right fragrance can remind you of a place, a person, or a
+            moment. We created Scenta to make exploring those possibilities
+            feel simple and enjoyable.
+          </p>
+          <p>
+            Browse by scent family, discover something new, and choose a
+            fragrance that suits your own style.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about_values">
+      <div class="container">
+        <div class="section_heading">
+          <p class="section_subtitle">The way we think</p>
+          <h2 class="section_title">Explore at your own pace</h2>
+        </div>
+
+        <div class="about_values_grid">
+          <article class="about_value_card">
+            <span>01</span>
+            <h3>Discover</h3>
+            <p>Explore fragrances across fresh, floral, and warm scent families.</p>
+          </article>
+
+          <article class="about_value_card">
+            <span>02</span>
+            <h3>Find your mood</h3>
+            <p>Look for notes and styles that suit the moment you have in mind.</p>
+          </article>
+
+          <article class="about_value_card">
+            <span>03</span>
+            <h3>Make it yours</h3>
+            <p>Choose a fragrance because it feels right for you.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about_cta">
+      <div class="container">
+        <p class="section_subtitle">Your next scent is waiting</p>
+        <h2>Ready to explore?</h2>
+        <a class="hero_button" href="shop.html">Browse the shop</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site_footer">
+    <div class="container footer_container">
+      <a href="../index.html" class="footer_brand">Scenta</a>
+      <p class="footer_tagline">Discover a fragrance that feels like you.</p>
+
+      <nav class="footer_links" aria-label="Footer navigation">
+        <a href="shop.html">Shop</a>
+        <a href="collection.html">Collections</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <p class="footer_copyright">&copy; 2026 Scenta. All rights reserved.</p>
     </div>
-  </section>
-
-  <section class="wrap story">
-    <h2>How Scenta began</h2>
-    <div>
-      <p>We started Scenta because buying perfume online is hard. You cannot smell a screen, and most product pages list ten notes without telling you how a bottle will actually feel on a Tuesday morning or at a wedding.</p>
-      <p>So we describe every fragrance in plain language, who it suits and when to wear it, and we offer small sample sizes so you can live with a scent before you commit to the full bottle.</p>
-    </div>
-  </section>
-
-  <section class="wrap notes">
-    <h2>How we think about a fragrance</h2>
-    <p>A perfume unfolds in three stages. We built our store the same way.</p>
-    <div class="pyramid">
-      <article class="note">
-        <div><h3>Top notes</h3><small>The first impression</small></div>
-        <p>Honest descriptions and clear photos. What you read on the page should match what arrives at your door.</p>
-      </article>
-      <article class="note">
-        <div><h3>Heart notes</h3><small>What you live with</small></div>
-        <p>A hand-picked range from classic florals to woods and spice, chosen because we would wear them ourselves.</p>
-      </article>
-      <article class="note">
-        <div><h3>Base notes</h3><small>What lasts</small></div>
-        <p>Authentic products, safe packaging, easy returns and support that answers when something goes wrong.</p>
-      </article>
-    </div>
-  </section>
-
-  <section class="facts">
-    <div class="wrap">
-      <ul>
-        <li><b>100% authentic</b>Sourced from verified suppliers</li>
-        <li><b>Sample sizes</b>Try before you buy the full bottle</li>   
-        <li><b>Easy returns</b>On unopened products</li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="wrap cta">
-    <h2>Find the one that feels like you</h2>
-    <p>Browse the collection and start with a sample if you are not sure.</p>
-    <a class="btn" href="shop.html">Shop perfumes</a>
-
-    
-  </section>
-</main>
-
-<footer>
-  <div class="wrap"><span>&copy; 2026 Scenta</span><span>Made with care in India</span></div>
-</footer>
-
+  </footer>
 </body>
 </html>

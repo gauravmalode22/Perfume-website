@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -27,19 +28,15 @@
           <ul>
             <li><a href="index.html" aria-current="page">Home</a></li>
             <li><a href="pages/shop.html">Shop</a></li>
-            <li><a href="pages/collection.html">Collections</a></li>
-            <li><a href="pages/about.html">About</a></li>
+            <li><a href="collection.html">Collections</a></li>
+            <li><a href="about.html">About</a></li>
             <li><a href="pages/contact.html">Contact</a></li>
           </ul>
         </nav>
 
         <div class="action_container">
           <div class="search_container">
-            <button
-              class="search_toggle"
-              type="button"
-              aria-label="Open search"
-              aria-expanded="false"
+            <button class="search_toggle" type="button" aria-label="Open search" aria-expanded="false"
               aria-controls="site-search">
               <i data-lucide="search"></i>
             </button>
@@ -64,21 +61,13 @@
           </div>
         </div>
 
-        <button
-          class="three_lines_menu_button"
-          type="button"
-          aria-label="Open menu"
-          aria-expanded="false">
+        <button class="three_lines_menu_button" type="button" aria-label="Open menu" aria-expanded="false">
           <i data-lucide="menu"></i>
         </button>
       </div>
 
       <form class="search_panel" id="site-search" role="search" hidden>
-        <input
-          id="product-search"
-          type="search"
-          placeholder="Search fragrances…"
-          aria-label="Search fragrances">
+        <input id="product-search" type="search" placeholder="Search fragrances…" aria-label="Search fragrances">
         <p class="search_feedback" aria-live="polite"></p>
       </form>
 
@@ -127,9 +116,7 @@
           </div>
 
           <div class="hero_image_container">
-            <img
-              src="assets/images/mainpagebackimg.jpg"
-              alt="Scenta fragrance collection">
+            <img src="assets/images/Gemini_Generated_Image_22kw5822kw5822kw.jpg" alt="Scenta fragrance collection">
           </div>
         </div>
       </div>
@@ -180,75 +167,152 @@
         <div class="product_grid">
           <article class="product_card">
             <div class="product_image_wrapper">
-              <img
-                src="assets/images/product1.jpg"
-                alt="Amber Noir perfume bottle">
-
-              <button
-                type="button"
-                class="wishlist_toggle"
-                aria-label="Add to wishlist">
+              <img src="assets/images/ambernoir.jpg" alt="Amber Noir perfume bottle">
+              <button type="button" class="wishlist_toggle" aria-label="Add Amber Noir to wishlist">
                 <i data-lucide="heart"></i>
               </button>
             </div>
-
             <div class="product_info">
               <h3 class="product_name">Amber Noir</h3>
               <p class="product_category">Eau de Parfum</p>
-
               <div class="product_footer">
                 <span class="product_price">₹2,499</span>
+                <button type="button" class="add_to_cart_btn" aria-label="Add Amber Noir to cart">
+                  <i data-lucide="shopping-cart"></i>
+                </button>
+              </div>
+            </div>
+          </article>
 
-                <button
-                  type="button"
-                  class="add_to_cart_btn"
-                  aria-label="Add Amber Noir to cart">
+          <article class="product_card">
+            <div class="product_image_wrapper">
+              <img src="assets/images/roseveil.jpg" alt="Rose Veil perfume bottle">
+              <button type="button" class="wishlist_toggle" aria-label="Add Rose Veil to wishlist">
+                <i data-lucide="heart"></i>
+              </button>
+            </div>
+            <div class="product_info">
+              <h3 class="product_name">Rose Veil</h3>
+              <p class="product_category">Floral Eau de Parfum</p>
+              <div class="product_footer">
+                <span class="product_price">₹2,799</span>
+                <button type="button" class="add_to_cart_btn" aria-label="Add Rose Veil to cart">
+                  <i data-lucide="shopping-cart"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product_card">
+            <div class="product_image_wrapper">
+              <img src="assets/images/citrusbloom.jpg" alt="Citrus Bloom perfume bottle">
+              <button type="button" class="wishlist_toggle" aria-label="Add Citrus Bloom to wishlist">
+                <i data-lucide="heart"></i>
+              </button>
+            </div>
+            <div class="product_info">
+              <h3 class="product_name">Citrus Bloom</h3>
+              <p class="product_category">Fresh Eau de Toilette</p>
+              <div class="product_footer">
+                <span class="product_price">₹1,999</span>
+                <button type="button" class="add_to_cart_btn" aria-label="Add Citrus Bloom to cart">
+                  <i data-lucide="shopping-cart"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product_card">
+            <div class="product_image_wrapper">
+              <img src="assets/images/oud reserve.jpg" alt="Oud Reserve perfume bottle">
+              <button type="button" class="wishlist_toggle" aria-label="Add Oud Reserve to wishlist">
+                <i data-lucide="heart"></i>
+              </button>
+            </div>
+            <div class="product_info">
+              <h3 class="product_name">Oud Reserve</h3>
+              <p class="product_category">Woody Eau de Parfum</p>
+              <div class="product_footer">
+                <span class="product_price">₹3,499</span>
+                <button type="button" class="add_to_cart_btn" aria-label="Add Oud Reserve to cart">
                   <i data-lucide="shopping-cart"></i>
                 </button>
               </div>
             </div>
           </article>
         </div>
-      </div>
     </section>
 
-    <section class="brand_story">
-      <div class="container brand_story_inner">
-        <p class="brand_story_label">The Scenta point of view</p>
+    <section class="brand_story" aria-labelledby="brand-story-title">
+      <div class="container">
+        <div class="brand_story_panel">
+          <div class="brand_story_content">
+            <p class="brand_story_label">The Scenta point of view</p>
 
-        <div>
-          <h2>A fragrance should feel like it belongs to you.</h2>
-          <p>
-            Discover scents for the moments, moods, and memories that make
-            your story personal.
-          </p>
-          <a href="pages/about.html" class="brand_story_link">
-            Discover our story
-          </a>
+            <h2 id="brand-story-title">
+              Make every moment unmistakably yours.
+            </h2>
+
+            <p class="brand_story_text">
+              The right fragrance becomes part of your story. Explore Scenta
+              and find the scent that feels like you.
+            </p>
+
+            <a href="pages/about.html" class="brand_story_link">
+              Discover our story <span aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <div class="brand_story_visual" aria-hidden="true">
+            <div class="brand_story_orbit">
+              <span class="brand_story_orbit_top">SCENTA · FRAGRANCE</span>
+              <span class="brand_story_monogram">S</span>
+              <span class="brand_story_orbit_bottom">YOUR SIGNATURE</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="site_footer">
-    <div class="container footer_container">
-      <a href="index.html" class="footer_brand">Scenta</a>
+    <div class="container">
+      <div class="footer_main">
+        <div class="footer_brand_block">
+          <a href="index.html" class="footer_brand">
+            <img src="assets/icons/mainwebsitelogo.png" alt="">
+            <span>Scenta</span>
+          </a>
 
-      <p class="footer_tagline">
-        Discover a fragrance that feels like you.
-      </p>
+          <p>Find a fragrance that feels like your own.</p>
+          <a class="footer_contact_link" href="pages/contact.html">
+            Need help? Contact us <span aria-hidden="true">→</span>
+          </a>
+        </div>
 
-      <nav class="footer_links" aria-label="Footer navigation">
-        <a href="pages/shop.html">Shop</a>
-        <a href="pages/collection.html">Collections</a>
-        <a href="pages/about.html">About</a>
-        <a href="pages/contact.html">Contact</a>
-      </nav>
+        <div class="footer_column">
+          <h2 class="footer_heading">Explore</h2>
+          <ul>
+            <li><a href="pages/shop.html">Shop fragrances</a></li>
+            <li><a href="pages/collection.html">Collections</a></li>
+          </ul>
+        </div>
 
-      <p class="footer_copyright">
-        &copy; 2026 Scenta. All rights reserved.
-      </p>
+        <div class="footer_column">
+          <h2 class="footer_heading">About Scenta</h2>
+          <ul>
+            <li><a href="pages/about.html">Our story</a></li>
+            <li><a href="pages/contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer_bottom">
+        <p>&copy; 2026 Scenta. All rights reserved.</p>
+        <a href="#top">Back to top ↑</a>
+      </div>
     </div>
   </footer>
 </body>
+
 </html>

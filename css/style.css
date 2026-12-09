@@ -270,6 +270,33 @@ header{
 .hero_image_container img {
   max-height: 560px;
 }
+.wishlist_toggle[aria-pressed="true"] {
+  color: #9b5149;
+}
+
+.wishlist_toggle[aria-pressed="true"] svg {
+  fill: currentColor;
+}
+
+.cart_count_badge {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  display: grid;
+  min-width: 18px;
+  height: 18px;
+  place-items: center;
+  padding: 0 4px;
+  border-radius: 50%;
+  color: white;
+  background: var(--secondary-color);
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.cart_count_badge[hidden] {
+  display: none;
+}
 
 @media (max-width: 767px) {
   .hero_container {
@@ -1041,60 +1068,516 @@ header{
 .nevigation_container a:focus-visible {
   outline: 2px solid var(--accent-color);
   outline-offset: 4px;
-}.site_footer {
-  padding: 42px 0 24px;
-  color: var(--surface-color);
-  background: var(--primary-color);
 }
 
-.footer_container {
+
+/* Find your fragrance mood  starts from here */
+.scent_families {
+  padding: 88px 0;
+  background: #f5f1e9;
+}
+
+.scent_families .section_heading {
+  margin-bottom: 42px;
+}
+
+.scent_family_grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.scent_family_card {
+  position: relative;
   display: flex;
-  flex-wrap: wrap;
+  min-height: 270px;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  overflow: hidden;
+  padding: 26px;
+  border: 1px solid rgba(48, 37, 31, 0.1);
+  background: linear-gradient(145deg, #f4eee4, #e8dfd2);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.scent_family_card::before {
+  position: absolute;
+  top: 28px;
+  right: 28px;
+  width: 132px;
+  aspect-ratio: 1;
+  border: 1px solid rgba(48, 37, 31, 0.12);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.42);
+  content: "";
+}
+
+.scent_family_card::after {
+  position: absolute;
+  top: 45px;
+  right: 45px;
+  width: 98px;
+  aspect-ratio: 1;
+  border: 1px solid rgba(48, 37, 31, 0.1);
+  border-radius: 50%;
+  content: "";
+}
+
+.scent_family_fresh {
+  background: linear-gradient(145deg, #edf1e8, #dce5d9);
+}
+
+.scent_family_floral {
+  background: linear-gradient(145deg, #f5ece9, #eadbd6);
+}
+
+.scent_family_warm {
+  background: linear-gradient(145deg, #f2e9dc, #e4d3bd);
+}
+
+.scent_family_card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(48, 37, 31, 0.1);
+}
+
+.scent_family_card span,
+.scent_family_card h3,
+.scent_family_card p {
+  position: relative;
+  z-index: 1;
+}
+
+.scent_family_card span {
+  color: var(--secondary-color);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.scent_family_card h3 {
+  margin: 34px 0 8px;
+  color: var(--primary-color);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.6rem;
+  font-weight: 500;
+}
+
+.scent_family_card p {
+  max-width: 260px;
+  margin: 0;
+  color: var(--muted-color);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.scent_family_link {
+  display: table;
+  margin: 30px auto 0;
+  color: var(--primary-color);
+  font-weight: 600;
+  text-decoration-color: var(--accent-color);
+  text-underline-offset: 5px;
+}
+
+@media (max-width: 700px) {
+  .scent_families {
+    padding: 58px 0;
+  }
+
+  .scent_family_grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .scent_family_card {
+    min-height: 220px;
+  }
+}
+/* Find your fragrance mood */
+.scent_families {
+  padding: 88px 0;
+  background: #f5f1e9;
+}
+
+.scent_families .section_heading {
+  margin-bottom: 42px;
+}
+
+.scent_family_grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.scent_family_card {
+  position: relative;
+  display: flex;
+  min-height: 270px;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-end;
+  overflow: hidden;
+  padding: 26px;
+  border: 1px solid rgba(48, 37, 31, 0.1);
+  background: linear-gradient(145deg, #f4eee4, #e8dfd2);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.scent_family_card::before {
+  position: absolute;
+  top: 28px;
+  right: 28px;
+  width: 132px;
+  aspect-ratio: 1;
+  border: 1px solid rgba(48, 37, 31, 0.12);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.42);
+  content: "";
+}
+
+.scent_family_card::after {
+  position: absolute;
+  top: 45px;
+  right: 45px;
+  width: 98px;
+  aspect-ratio: 1;
+  border: 1px solid rgba(48, 37, 31, 0.1);
+  border-radius: 50%;
+  content: "";
+}
+
+.scent_family_fresh {
+  background: linear-gradient(145deg, #edf1e8, #dce5d9);
+}
+
+.scent_family_floral {
+  background: linear-gradient(145deg, #f5ece9, #eadbd6);
+}
+
+.scent_family_warm {
+  background: linear-gradient(145deg, #f2e9dc, #e4d3bd);
+}
+
+.scent_family_card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(48, 37, 31, 0.1);
+}
+
+.scent_family_card span,
+.scent_family_card h3,
+.scent_family_card p {
+  position: relative;
+  z-index: 1;
+}
+
+.scent_family_card span {
+  color: var(--secondary-color);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.scent_family_card h3 {
+  margin: 34px 0 8px;
+  color: var(--primary-color);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.6rem;
+  font-weight: 500;
+}
+
+.scent_family_card p {
+  max-width: 260px;
+  margin: 0;
+  color: var(--muted-color);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.scent_family_link {
+  display: table;
+  margin: 30px auto 0;
+  color: var(--primary-color);
+  font-weight: 600;
+  text-decoration-color: var(--accent-color);
+  text-underline-offset: 5px;
+}
+
+@media (max-width: 700px) {
+  .scent_families {
+    padding: 58px 0;
+  }
+
+  .scent_family_grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .scent_family_card {
+    min-height: 220px;
+  }
+}
+
+/* Brand story */
+.brand_story {
+  padding: 76px 0;
+  background: #f3efe7;
+}
+
+.brand_story_panel {
+  display: grid;
+  min-height: 390px;
+  grid-template-columns: 1.2fr 0.8fr;
   align-items: center;
-  justify-content: space-between;
-  gap: 18px 28px;
+  gap: 40px;
+  overflow: hidden;
+  padding: clamp(32px, 6vw, 72px);
+  color: #fffdf9;
+  background:
+    radial-gradient(ellipse at 82% 50%, rgba(184, 144, 92, 0.2), transparent 38%),
+    #30251f;
+}
+
+.brand_story_content {
+  max-width: 590px;
+}
+
+.brand_story_label {
+  margin: 0 0 18px;
+  color: #d6b587;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+}
+
+.brand_story_content h2 {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.5rem, 4.5vw, 4.2rem);
+  font-weight: 500;
+  line-height: 1.03;
+  letter-spacing: -0.035em;
+}
+
+.brand_story_text {
+  max-width: 470px;
+  margin: 22px 0 26px;
+  color: rgba(255, 253, 249, 0.76);
+  font-size: 0.98rem;
+  line-height: 1.8;
+}
+
+.brand_story_link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #d6b587;
+  color: #fffdf9;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.brand_story_link span {
+  transition: transform 0.2s ease;
+}
+
+.brand_story_link:hover span {
+  transform: translateX(4px);
+}
+
+.brand_story_visual {
+  display: grid;
+  min-height: 260px;
+  place-items: center;
+}
+
+.brand_story_orbit {
+  position: relative;
+  display: grid;
+  width: min(100%, 280px);
+  aspect-ratio: 1;
+  place-items: center;
+  border: 1px solid rgba(214, 181, 135, 0.55);
+  border-radius: 50%;
+}
+
+.brand_story_orbit::before,
+.brand_story_orbit::after {
+  position: absolute;
+  border: 1px solid rgba(214, 181, 135, 0.28);
+  border-radius: 50%;
+  content: "";
+}
+
+.brand_story_orbit::before {
+  inset: 14px;
+}
+
+.brand_story_orbit::after {
+  inset: 30px;
+}
+
+.brand_story_monogram {
+  color: #e4c79f;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 7rem;
+  font-style: italic;
+  line-height: 1;
+}
+
+.brand_story_orbit_top,
+.brand_story_orbit_bottom {
+  position: absolute;
+  z-index: 1;
+  color: rgba(255, 253, 249, 0.78);
+  font-size: 0.62rem;
+  letter-spacing: 0.2em;
+}
+
+.brand_story_orbit_top {
+  top: 34px;
+}
+
+.brand_story_orbit_bottom {
+  bottom: 34px;
+}
+
+@media (max-width: 760px) {
+  .brand_story {
+    padding: 52px 0;
+  }
+
+  .brand_story_panel {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 34px 26px;
+  }
+
+  .brand_story_visual {
+    min-height: 220px;
+  }
+
+  .brand_story_orbit {
+    width: 210px;
+  }
+
+  .brand_story_monogram {
+    font-size: 5.5rem;
+  }
+}
+
+
+/* Home page footer */
+.site_footer {
+  color: #f8f4ed;
+  background: #29201b;
+}
+
+.footer_main {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr;
+  gap: 48px;
+  padding: 56px 0 44px;
 }
 
 .footer_brand {
-  color: var(--surface-color);
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: #fffdf9;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 1.5rem;
   font-weight: 600;
   text-decoration: none;
 }
 
-.footer_tagline,
-.footer_copyright {
-  margin: 0;
-  color: rgba(255, 255, 255, 0.75);
-  font-size: 0.85rem;
+.footer_brand img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
 }
 
-.footer_links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
+.footer_brand_block > p {
+  max-width: 280px;
+  margin: 16px 0;
+  color: rgba(248, 244, 237, 0.72);
+  line-height: 1.7;
 }
 
-.footer_links a {
-  color: var(--surface-color);
-  font-size: 0.85rem;
+.footer_contact_link {
+  color: #e0bf91;
+  font-size: 0.9rem;
   text-decoration: none;
 }
 
-.footer_links a:hover {
-  color: var(--accent-color);
+.footer_contact_link span {
+  display: inline-block;
+  margin-left: 4px;
+  transition: transform 0.2s ease;
 }
 
-.footer_copyright {
-  width: 100%;
-  padding-top: 18px;
-  border-top: 1px solid rgba(255, 255, 255, 0.18);
+.footer_contact_link:hover span {
+  transform: translateX(4px);
 }
 
-@media (max-width: 600px) {
-  .footer_container {
-    align-items: flex-start;
+.footer_heading {
+  margin: 6px 0 18px;
+  color: #e0bf91;
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.footer_column ul {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer_column a,
+.footer_bottom a {
+  color: rgba(248, 244, 237, 0.82);
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer_column a:hover,
+.footer_bottom a:hover {
+  color: #e0bf91;
+}
+
+.footer_bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 18px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.footer_bottom p {
+  margin: 0;
+  color: rgba(248, 244, 237, 0.62);
+  font-size: 0.8rem;
+}
+
+@media (max-width: 700px) {
+  .footer_main {
+    grid-template-columns: 1fr 1fr;
+    gap: 32px 22px;
+    padding: 42px 0 32px;
+  }
+
+  .footer_brand_block {
+    grid-column: 1 / -1;
+  }
+
+  .footer_bottom {
     flex-direction: column;
   }
 }
