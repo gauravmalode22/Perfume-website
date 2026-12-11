@@ -1,15 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Scenta — Sign In</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/lucide-static/0.294.0/umd/lucide.min.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sign in to your Scenta account.">
+  <title>Sign In | Scenta</title>
+
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/sign.css">
 </head>
-<body>
-  
+
+<body class="signin_page">
+  <main class="signin_main">
+    <a class="signin_brand" href="../index.html">
+      <img src="../assets/icons/mainwebsitelogo.png" alt="">
+      <span>Scenta</span>
+    </a>
+
+    <section class="signin_card" aria-labelledby="signin-title">
+      <p class="section_subtitle">Welcome back</p>
+      <h1 id="signin-title">Sign in to Scenta</h1>
+      <p class="signin_intro">Enter your account details to continue.</p>
+
+      <form class="signin_form">
+        <div class="signin_field">
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+
+        <div class="signin_field">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" required>
+        </div>
+
+        <button class="signin_submit" type="submit">Sign in</button>
+      </form>
+      <p class="signup_prompt">
+        New to Scenta? <a href="signup.html">Create an account</a>
+      </p>
+
+      <a class="signin_home_link" href="../index.html">Back to home</a>
+    </section>
+  </main>
 </body>
+
 </html>

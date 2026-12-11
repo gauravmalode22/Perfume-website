@@ -1470,107 +1470,165 @@ header{
 }
 
 
-/* Home page footer */
+/* Scenta footer */
 .site_footer {
-  color: #f8f4ed;
-  background: #29201b;
+  position: relative;
+  overflow: hidden;
+  padding: 54px 0 0;
+  background-color: #061633;
+  background-image:
+    radial-gradient(circle, rgb(159 184 224 / 45%) 2px, transparent 3px),
+    linear-gradient(rgb(114 145 190 / 9%) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(114 145 190 / 9%) 1px, transparent 1px);
+  background-size: 260px 100px, 60px 60px, 60px 60px;
+  background-position: 28px 10px, center center, center center;
+  color: #f4f6fb;
+}
+
+.footer_container {
+  position: relative;
+  z-index: 1;
 }
 
 .footer_main {
   display: grid;
-  grid-template-columns: 1.6fr 1fr 1fr;
-  gap: 48px;
-  padding: 56px 0 44px;
+  grid-template-columns: minmax(230px, 1.8fr) repeat(3, minmax(120px, 1fr));
+  gap: 55px;
+  padding: 0 20px 44px;
 }
 
 .footer_brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  color: #fffdf9;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 1.5rem;
+  display: inline-block;
+  margin-bottom: 16px;
+  color: #fff;
+  font-size: 2rem;
   font-weight: 600;
+  letter-spacing: -0.04em;
   text-decoration: none;
-}
-
-.footer_brand img {
-  width: 42px;
-  height: 42px;
-  object-fit: contain;
 }
 
 .footer_brand_block > p {
-  max-width: 280px;
-  margin: 16px 0;
-  color: rgba(248, 244, 237, 0.72);
-  line-height: 1.7;
-}
-
-.footer_contact_link {
-  color: #e0bf91;
+  max-width: 300px;
+  margin: 0 0 18px;
+  color: #b7c1d4;
   font-size: 0.9rem;
-  text-decoration: none;
+  line-height: 1.65;
 }
 
-.footer_contact_link span {
-  display: inline-block;
-  margin-left: 4px;
-  transition: transform 0.2s ease;
+.footer_socials {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0 24px;
 }
 
-.footer_contact_link:hover span {
-  transform: translateX(4px);
-}
-
-.footer_heading {
-  margin: 6px 0 18px;
-  color: #e0bf91;
-  font-size: 0.75rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-}
-
-.footer_column ul {
+.footer_socials a {
   display: grid;
-  gap: 12px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border-radius: 50%;
+  background: #f4f6fb;
+  color: #061633;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: transform 160ms ease, background-color 160ms ease;
 }
 
-.footer_column a,
-.footer_bottom a {
-  color: rgba(248, 244, 237, 0.82);
+.footer_socials a:hover {
+  transform: translateY(-3px);
+  background: #dce7f8;
+}
+
+.footer_brand_block .footer_discover_label {
+  margin: 0 0 5px;
+  color: #b7c1d4;
+  font-size: 0.82rem;
+}
+
+.footer_discover_link {
+  color: #fff;
   font-size: 0.9rem;
   text-decoration: none;
-  transition: color 0.2s ease;
 }
 
-.footer_column a:hover,
-.footer_bottom a:hover {
-  color: #e0bf91;
+.footer_discover_link:hover,
+.footer_link_column a:hover,
+.footer_bottom_links a:hover {
+  color: #a9c8ff;
+}
+
+.footer_link_column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.footer_link_column h2 {
+  margin: 3px 0 5px;
+  color: #8e9cb5;
+  font-size: 0.82rem;
+  font-weight: 500;
+}
+
+.footer_link_column a {
+  color: #f0f3f9;
+  font-size: 0.87rem;
+  text-decoration: none;
+  transition: color 160ms ease;
+}
+
+.footer_chevron {
+  height: 45px;
+  color: #eaf0fa;
+  font-size: 2rem;
+  line-height: 1;
+  text-align: center;
 }
 
 .footer_bottom {
   display: flex;
+  min-height: 68px;
+  align-items: center;
   justify-content: space-between;
-  gap: 16px;
-  padding: 18px 0;
-  border-top: 1px solid rgba(255, 255, 255, 0.16);
+  gap: 20px;
+  padding: 18px 24px;
+  border: 1px solid rgb(166 188 225 / 8%);
+  border-bottom: 0;
+  border-radius: 24px 24px 0 0;
+  background: rgb(53 73 111 / 42%);
 }
 
 .footer_bottom p {
   margin: 0;
-  color: rgba(248, 244, 237, 0.62);
-  font-size: 0.8rem;
+  color: #9eabc1;
+  font-size: 0.78rem;
 }
 
-@media (max-width: 700px) {
+.footer_bottom_links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.footer_bottom_links a {
+  color: #f0f3f9;
+  font-size: 0.8rem;
+  text-decoration: none;
+  transition: color 160ms ease;
+}
+
+@media (max-width: 760px) {
+  .site_footer {
+    padding-top: 42px;
+  }
+
   .footer_main {
-    grid-template-columns: 1fr 1fr;
-    gap: 32px 22px;
-    padding: 42px 0 32px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 36px 24px;
+    padding: 0 8px 32px;
   }
 
   .footer_brand_block {
@@ -1578,6 +1636,72 @@ header{
   }
 
   .footer_bottom {
+    align-items: flex-start;
     flex-direction: column;
+    border-radius: 18px 18px 0 0;
   }
+}
+
+@media (max-width: 420px) {
+  .footer_main {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px 16px;
+  }
+
+  .footer_link_column a {
+    font-size: 0.82rem;
+  }
+
+  .footer_bottom_links {
+    gap: 14px;
+  }
+}
+/* Footer colors to match Scenta's green and warm-neutral palette */
+.site_footer {
+  background-color: #24382d;
+  background-image:
+    radial-gradient(circle, rgb(226 241 228 / 35%) 2px, transparent 3px),
+    linear-gradient(rgb(226 241 228 / 7%) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(226 241 228 / 7%) 1px, transparent 1px);
+}
+
+.footer_brand,
+.footer_link_column a,
+.footer_bottom_links a,
+.footer_discover_link {
+  color: #f7f4ec;
+}
+
+.footer_brand_block > p,
+.footer_brand_block .footer_discover_label,
+.footer_bottom p {
+  color: #c7d2c7;
+}
+
+.footer_link_column h2 {
+  color: #c3a77e;
+}
+
+.footer_socials a {
+  background: #e2f1e4;
+  color: #24382d;
+}
+
+.footer_socials a:hover {
+  background: #c9dfcc;
+}
+
+.footer_discover_link:hover,
+.footer_link_column a:hover,
+.footer_bottom_links a:hover {
+  color: #d9bd91;
+}
+
+.footer_bottom {
+  border-color: rgb(226 241 228 / 10%);
+  background: rgb(226 241 228 / 8%);
+}
+
+.footer_chevron {
+  color: #e2f1e4;
 }

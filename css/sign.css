@@ -1,0 +1,122 @@
+.signin_page {
+  min-height: 100vh;
+  background: #e2f1e4;
+}
+
+.signin_main {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 32px 18px;
+}
+
+.signin_brand {
+  position: absolute;
+  top: 28px;
+  left: max(24px, calc((100% - 1100px) / 2));
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #24382d;
+  font-size: 1.3rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.signin_brand img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+}
+
+.signin_card {
+  width: min(100%, 440px);
+  padding: 38px;
+  border: 1px solid #e8e1d8;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 15px 45px rgb(36 56 45 / 10%);
+}
+
+.signin_card h1 {
+  margin: 8px 0;
+  color: #28231f;
+  font-size: clamp(1.8rem, 5vw, 2.4rem);
+}
+
+.signin_intro {
+  margin: 0 0 26px;
+  color: #625b53;
+  line-height: 1.6;
+}
+
+.signin_form {
+  display: grid;
+  gap: 18px;
+}
+
+.signin_field {
+  display: grid;
+  gap: 8px;
+}
+
+.signin_field label {
+  color: #28231f;
+  font-weight: 600;
+}
+
+.signin_field input {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #d9d1c7;
+  border-radius: 7px;
+  font: inherit;
+}
+
+.signin_field input:focus {
+  border-color: #806447;
+  outline: 3px solid rgb(128 100 71 / 18%);
+}
+
+.signin_submit {
+  padding: 14px;
+  border: 0;
+  border-radius: 7px;
+  background: #24382d;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.signin_submit:hover {
+  background: #405b49;
+}
+
+.signin_home_link {
+  display: inline-block;
+  margin-top: 22px;
+  color: #625b53;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 480px) {
+  .signin_brand {
+    top: 18px;
+    left: 18px;
+  }
+
+  .signin_card {
+    padding: 28px 22px;
+  }
+}
+.signup_prompt {
+  margin: 20px 0 0;
+  color: #625b53;
+  font-size: 0.9rem;
+}
+
+.signup_prompt a {
+  color: #24382d;
+  font-weight: 600;
+}
