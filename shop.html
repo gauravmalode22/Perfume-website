@@ -1,197 +1,263 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shop | Scenta</title>
-<style>
-  *{box-sizing:border-box}
-  body{font-family:Arial,sans-serif;margin:0;color:#2c2234;line-height:1.6;background:#faf6f9}
-  a{text-decoration:none;color:inherit}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shop Scenta perfumes and discover your next fragrance.">
+  <meta name="theme-color" content="#e2f1e4">
+  <title>Shop Fragrances | Scenta</title>
 
-  /* Header */
-  header{
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    flex-wrap:wrap;
-    gap:12px;
-    padding:18px 40px;
-    background:#fff;
-    box-shadow:0 2px 12px rgba(44,34,52,.08);
-    position:sticky;top:0;z-index:5}
-  .logo{
-    font-family:Georgia,serif;
-    font-size:28px;
-    font-weight:bold;
-    letter-spacing:2px;
-    color:#7a5c99
-  }
-  /* Banner */
-  .banner{
-    text-align:center;
-    padding:70px 20px;
-    color:#fff;
-    background:linear-gradient(135deg,#2c2234,#7a5c99)
-  }
-  .banner h1{
-    font-family:Georgia,serif;
-    font-size:42px;margin:0 0 8px
-  }
-  .banner p{
-    margin:0;
-    font-size:18px;
-    color:#e7d6e0
-  }
-  /* Products */
-  main{
-    max-width:1100px;
-    margin:0 auto;
-    padding:50px 20px
-  }
-  .grid{
-    display:grid
-    ;
-    grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:28px}
-  .card{
-    background:#fff;
-    border-radius:14px;
-    overflow:hidden;
-    position:relative;
-    box-shadow:0 4px 14px rgba(44,34,52,.08);
-    transition:transform .25s,box-shadow .25s
-  }
-  .card:hover{
-    transform:translateY(-6px);
-    box-shadow:0 12px 26px rgba(44,34,52,.16)
-  }
-  .badge{
-    position:absolute;
-    top:12px;
-    left:12px;
-    background:#b8924a;
-    color:#fff;
-    font-size:12px;padding:3px 10px;border-radius:20px}
-
-  .photo{height:230px;display:flex;align-items:center;justify-content:center;background:linear-gradient(160deg,#f4eef3,#e7d6e0)}
-  .bottle{position:relative;width:70px;height:130px}
-  .bottle::before{content:"";position:absolute;left:22px;top:-26px;width:26px;height:20px;background:#b8924a;border-radius:3px}
-  .bottle::after{content:"";position:absolute;inset:0;border-radius:10px;
-    background:linear-gradient(160deg,#fff -40%,var(--c) 70%);box-shadow:0 8px 14px rgba(0,0,0,.18)}
-
-  .info{padding:18px;text-align:center}
-  .info h3{font-family:Georgia,serif;font-size:21px;margin:0}
-  .type{font-size:14px;color:#7a5c99;margin:2px 0}
-  .stars{color:#b8924a;font-size:14px;letter-spacing:2px}
-  .price{font-size:20px;font-weight:bold;margin:8px 0 14px}
-  .price s{font-size:14px;color:#999;font-weight:normal;margin-left:6px}
-  .btn{display:block;background:#7a5c99;color:#fff;padding:11px;border-radius:8px;transition:     .2s}
-  .btn:hover{background:#2c2234}
-
-  footer{background:#2c2234;color:#e7d6e0;text-align:center;padding:26px 20px;font-size:14px}
-
-  @media(max-width:600px){
-    header{padding:14px 20px;justify-content:center}
-    nav a{margin:0 10px}
-    .banner h1{font-size:32px}
-  }
-</style>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/shop.css">
+  <script src="../js/lucide.min.js" defer></script>
+  <script src="../js/script.js" defer></script>
 </head>
+
 <body>
+  <header>
+    <div class="container">
+      <div class="header_container">
+        <a href="../index.html" class="logo_container" aria-label="Scenta home">
+          <img src="../assets/icons/mainwebsitelogo.png" alt="">
+          <span class="website_name">Scenta</span>
+        </a>
 
-<header>
-  <a href="index.html" class="logo">SCENTA</a>
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="shop.html" class="active">Shop</a>
-    <a href="about.html">About</a>
-    <a href="contact.html">Contact</a>
-  </nav>
-</header>
+        <nav class="nevigation_container" aria-label="Main navigation">
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="shop.html" aria-current="page">Shop</a></li>
+            <li><a href="collection.html">Collections</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
 
-<section class="banner">
-  <h1>Shop Perfumes</h1>
-  <p>Find the scent that feels like you</p>
-</section>
+        <div class="action_container">
+          <div class="search_container">
+            <button class="search_toggle" type="button" aria-label="Open search" aria-expanded="false"
+              aria-controls="site-search">
+              <i data-lucide="search"></i>
+            </button>
+          </div>
+          <div class="wishlist_container">
+            <button type="button" aria-label="Wishlist"><i data-lucide="heart"></i></button>
+          </div>
+          <div class="profile_container">
+            <a href="Sign.html" aria-label="Profile"><i data-lucide="user"></i></a>
+          </div>
+          <div class="cart_container">
+            <button type="button" aria-label="Shopping cart"><i data-lucide="shopping-cart"></i></button>
+          </div>
+        </div>
 
-<main>
-  <div class="grid">
+        <button class="three_lines_menu_button" type="button" aria-label="Open menu" aria-expanded="false">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
 
-    <div class="card">
-      <span class="badge">Bestseller</span>
-      <div class="photo"><div class="bottle" style="--c:#d98fa8"></div></div>
-      <div class="info">
-        <h3>Rose Noir</h3>
-        <div class="type">Floral &middot; 50 ml</div>
-        <div class="stars">★★★★★</div>
-        <div class="price">₹2,499</div>
-        <a class="btn" href="#">Add to Cart</a>
+      <form class="search_panel" id="site-search" role="search" hidden>
+        <input id="product-search" type="search" placeholder="Search fragrances..." aria-label="Search fragrances">
+        <p class="search_feedback" aria-live="polite"></p>
+      </form>
+
+      <nav class="mobile_hover_response_menu" aria-label="Mobile navigation">
+        <ul class="mobile_nav_list">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="collection.html">Collections</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="mobile_menu_actions">
+          <a href="Sign.html"><i data-lucide="user"></i><span>Profile</span></a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="shop_intro">
+      <div class="container">
+        <p class="section_subtitle">The Scenta shop</p>
+        <h1>Find a fragrance for your story.</h1>
+        <p>Explore the collection and discover a scent that feels like you.</p>
+        <a class="hero_button" href="collection.html">Browse by scent family</a>
+      </div>
+    </section>
+
+    <section class="shop_catalog">
+      <div class="container">
+        <div class="shop_catalog_heading">
+          <div>
+            <p class="section_subtitle">Explore Scenta</p>
+            <h2 class="section_title">All fragrances</h2>
+          </div>
+          <span class="shop_product_count">6 fragrances</span>
+        </div>
+
+        <div class="shop_product_grid">
+          <article class="product_card">
+            <div class="product_image_wrapper">
+              <img src="../assets/images/product1.jpg" alt="Amber Noir perfume bottle">
+              <button class="wishlist_toggle" type="button" aria-label="Add Amber Noir to wishlist">
+                <i data-lucide="heart"></i>
+              </button>
+            </div>
+            <div class="product_info">
+              <h3 class="product_name">Amber Noir</h3>
+              <p class="product_category">Warm Eau de Parfum</p>
+              <div class="product_footer">
+                <span class="product_price">₹2,499</span>
+                <button class="add_to_cart_btn" type="button" aria-label="Add Amber Noir to cart">
+                  <i data-lucide="shopping-cart"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product_card">
+            <div class="product_image_wrapper">
+              <img src="../assets/images/product2.jpg" alt="Rose Veil perfume bottle">
+              <button class="wishlist_toggle" type="button" aria-label="Add Rose Veil to wishlist">
+                <i data-lucide="heart"></i>
+              </button>
+            </div>
+            <div class="product_info">
+              <h3 class="product_name">Rose Veil</h3>
+              <p class="product_category">Floral Eau de Parfum</p>
+              <div class="product_footer">
+                <span class="product_price">₹2,799</span>
+                <button class="add_to_cart_btn" type="button" aria-label="Add Rose Veil to cart">
+                  <i data-lucide="shopping-cart"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product_card">
+            <div class="product_image_wrapper">
+              <img src="../assets/images/product3.jpg" alt="Citrus Bloom perfume bottle">
+              <button class="wishlist_toggle" type="button" aria-label="Add Citrus Bloom to wishlist">
+                <i data-lucide="heart"></i>
+              </button>
+            </div>
+            <div class="product_info">
+              <h3 class="product_name">Citrus Bloom</h3>
+              <p class="product_category">Fresh Eau de Parfum</p>
+              <div class="product_footer">
+                <span class="product_price">₹1,999</span>
+                <button class="add_to_cart_btn" type="button" aria-label="Add Citrus Bloom to cart">
+                  <i data-lucide="shopping-cart"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product_card">
+            <div class="product_image_wrapper">
+              <img src="../assets/images/product4.jpg" alt="Oud Reserve perfume bottle">
+              <button class="wishlist_toggle" type="button" aria-label="Add Oud Reserve to wishlist">
+                <i data-lucide="heart"></i>
+              </button>
+            </div>
+            <div class="product_info">
+              <h3 class="product_name">Oud Reserve</h3>
+              <p class="product_category">Woody Eau de Parfum</p>
+              <div class="product_footer">
+                <span class="product_price">₹3,499</span>
+                <button class="add_to_cart_btn" type="button" aria-label="Add Oud Reserve to cart">
+                  <i data-lucide="shopping-cart"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product_card">
+            <div class="product_image_wrapper">
+              <img src="../assets/images/product5.jpg" alt="Morning Dew perfume bottle">
+              <button class="wishlist_toggle" type="button" aria-label="Add Morning Dew to wishlist">
+                <i data-lucide="heart"></i>
+              </button>
+            </div>
+            <div class="product_info">
+              <h3 class="product_name">Morning Dew</h3>
+              <p class="product_category">Fresh Eau de Parfum</p>
+              <div class="product_footer">
+                <span class="product_price">₹2,499</span>
+                <button class="add_to_cart_btn" type="button" aria-label="Add Morning Dew to cart">
+                  <i data-lucide="shopping-cart"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product_card">
+            <div class="product_image_wrapper">
+              <img src="../assets/images/product6.jpg" alt="Jasmine Whisper perfume bottle">
+              <button class="wishlist_toggle" type="button" aria-label="Add Jasmine Whisper to wishlist">
+                <i data-lucide="heart"></i>
+              </button>
+            </div>
+            <div class="product_info">
+              <h3 class="product_name">Jasmine Whisper</h3>
+              <p class="product_category">Floral Eau de Parfum</p>
+              <div class="product_footer">
+                <span class="product_price">₹2,499</span>
+                <button class="add_to_cart_btn" type="button" aria-label="Add Jasmine Whisper to cart">
+                  <i data-lucide="shopping-cart"></i>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site_footer">
+    <div class="container footer_container">
+      <div class="footer_main">
+        <div class="footer_brand_block">
+          <a href="../index.html" class="footer_brand">Scenta</a>
+          <p>Discover fragrances for different moods, moments, and personal styles.</p>
+          <div class="footer_socials" aria-label="Social media">
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="YouTube">yt</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="X">x</a>
+          </div>
+        </div>
+        <nav class="footer_link_column" aria-label="Shop links">
+          <h2>Shop</h2>
+          <a href="shop.html">All fragrances</a>
+          <a href="collection.html">Collections</a>
+          <a href="../index.html#best-sellers-title">Best sellers</a>
+        </nav>
+        <nav class="footer_link_column" aria-label="Company links">
+          <h2>Scenta</h2>
+          <a href="about.html">About us</a>
+          <a href="contact.html">Contact us</a>
+          <a href="Sign.html">My account</a>
+        </nav>
+        <nav class="footer_link_column" aria-label="Help links">
+          <h2>Help</h2>
+          <a href="contact.html">Order questions</a>
+          <a href="contact.html">Fragrance advice</a>
+          <a href="contact.html">Get support</a>
+        </nav>
+      </div>
+      <div class="footer_chevron" aria-hidden="true">⌄</div>
+      <div class="footer_bottom">
+        <p>© 2026 Scenta. All rights reserved.</p>
+        <div class="footer_bottom_links">
+          <a href="contact.html">Contact</a>
+          <a href="about.html">About Scenta</a>
+          <a href="shop.html">Shop</a>
+        </div>
       </div>
     </div>
-
-    <div class="card">
-      <div class="photo"><div class="bottle" style="--c:#b8924a"></div></div>
-      <div class="info">
-        <h3>Amber Oud</h3>
-        <div class="type">Woody &middot; 50 ml</div>
-        <div class="stars">★★★★☆</div>
-        <div class="price">₹3,299</div>
-        <a class="btn" href="#">Add to Cart</a>
-      </div>
-    </div>
-
-    <div class="card">
-      <span class="badge">Sale</span>
-      <div class="photo"><div class="bottle" style="--c:#8fcf9f"></div></div>
-      <div class="info">
-        <h3>Citrus Breeze</h3>
-        <div class="type">Fresh &middot; 100 ml</div>
-        <div class="stars">★★★★☆</div>
-        <div class="price">₹1,899 <s>₹2,399</s></div>
-        <a class="btn" href="#">Add to Cart</a>
-      </div>
-    </div>
-
-    <div class="card">
-      <div class="photo"><div class="bottle" style="--c:#e8b86d"></div></div>
-      <div class="info">
-        <h3>Vanilla Dusk</h3>
-        <div class="type">Sweet &middot; 50 ml</div>
-        <div class="stars">★★★★★</div>
-        <div class="price">₹2,199</div>
-        <a class="btn" href="#">Add to Cart</a>
-      </div>
-    </div>
-
-    <div class="card">
-      <span class="badge">New</span>
-      <div class="photo"><div class="bottle" style="--c:#7a5c99"></div></div>
-      <div class="info">
-        <h3>Midnight Musk</h3>
-        <div class="type">Musky &middot; 100 ml</div>
-        <div class="stars">★★★★★</div>
-        <div class="price">₹2,999</div>
-        <a class="btn" href="#">Add to Cart</a>
-      </div>
-    </div>
-
-    <div class="card">
-      <div class="photo"><div class="bottle" style="--c:#f2c9d8"></div></div>
-      <div class="info">
-        <h3>Jasmine Bloom</h3>
-        <div class="type">Floral &middot; 30 ml</div>
-        <div class="stars">★★★★☆</div>
-        <div class="price">₹1,499</div>
-        <a class="btn" href="#">Add to Cart</a>
-      </div>
-    </div>
-
-  </div>
-
-
-<footer>
-  <p>&copy; 2026 Scenta. All rights reserved.</p>
-</footer>
-
+  </footer>
 </body>
-</html></main>
+
+</html>
