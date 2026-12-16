@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -35,8 +36,8 @@
 
         <div class="action_container">
           <div class="search_container">
-            <button class="search_toggle" type="button" aria-label="Open search"
-              aria-expanded="false" aria-controls="site-search">
+            <button class="search_toggle" type="button" aria-label="Open search" aria-expanded="false"
+              aria-controls="site-search">
               <i data-lucide="search"></i>
             </button>
           </div>
@@ -57,15 +58,13 @@
           </div>
         </div>
 
-        <button class="three_lines_menu_button" type="button"
-          aria-label="Open menu" aria-expanded="false">
+        <button class="three_lines_menu_button" type="button" aria-label="Open menu" aria-expanded="false">
           <i data-lucide="menu"></i>
         </button>
       </div>
 
       <form class="search_panel" id="site-search" role="search" hidden>
-        <input id="product-search" type="search"
-          placeholder="Search fragrances..." aria-label="Search fragrances">
+        <input id="product-search" type="search" placeholder="Search fragrances..." aria-label="Search fragrances">
         <p class="search_feedback" aria-live="polite"></p>
       </form>
 
@@ -100,8 +99,7 @@
         </div>
 
         <div class="about_hero_image">
-          <img src="../assets/images/mainpagebackimg.jpg"
-            alt="Fragrance bottles from the Scenta collection">
+          <img src="../assets/images/mainpagebackimg.jpg" alt="Fragrance bottles from the Scenta collection">
         </div>
       </div>
     </section>
@@ -164,18 +162,61 @@
 
   <footer class="site_footer">
     <div class="container footer_container">
-      <a href="../index.html" class="footer_brand">Scenta</a>
-      <p class="footer_tagline">Discover a fragrance that feels like you.</p>
+      <div class="footer_main">
+        <div class="footer_brand_block">
+          <a href="index.html" class="footer_brand">Scenta</a>
+          <p>
+            Discover fragrances for different moods, moments, and personal styles.
+            Find a scent that feels like you.
+          </p>
 
-      <nav class="footer_links" aria-label="Footer navigation">
-        <a href="shop.html">Shop</a>
-        <a href="collection.html">Collections</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
-      </nav>
+          <div class="footer_socials" aria-label="Social media">
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="YouTube">yt</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="X">x</a>
+          </div>
 
-      <p class="footer_copyright">&copy; 2026 Scenta. All rights reserved.</p>
+          <p class="footer_discover_label">Looking for your next fragrance?</p>
+          <a class="footer_discover_link" href="pages/collection.html">
+            Explore our collections <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <nav class="footer_link_column" aria-label="Shop links">
+          <h2>Shop</h2>
+          <a href="pages/shop.html">All fragrances</a>
+          <a href="pages/collection.html">Collections</a>
+          <a href="index.html#best-sellers-title">Best sellers</a>
+        </nav>
+
+        <nav class="footer_link_column" aria-label="Company links">
+          <h2>Scenta</h2>
+          <a href="../pages/about.html">About us</a>
+          <a href="contact.html">Contact us</a>
+          <a href="Sign.html">My account</a>
+        </nav>
+
+        <nav class="footer_link_column" aria-label="Help links">
+          <h2>Help</h2>
+          <a href="pages/contact.html">Order questions</a>
+          <a href="pages/contact.html">Fragrance advice</a>
+          <a href="pages/contact.html">Get support</a>
+        </nav>
+      </div>
+
+      <div class="footer_chevron" aria-hidden="true">⌄</div>
+
+      <div class="footer_bottom">
+        <p>© 2026 Scenta. All rights reserved.</p>
+        <div class="footer_bottom_links">
+          <a href="contact.html">Contact</a>
+          <a href="about.html">About Scenta</a>
+          <a href="shop.html">Shop</a>
+        </div>
+      </div>
     </div>
   </footer>
 </body>
+
 </html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account | Scenta</title>
+
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/sign.css">
+</head>
+
+<body class="signin_page">
+  <main class="signin_main">
+    <a class="signin_brand" href="../index.html">
+      <img src="../assets/icons/mainwebsitelogo.png" alt="">
+      <span>Scenta</span>
+    </a>
+
+    <section class="signin_card" aria-labelledby="signup-title">
+      <p class="section_subtitle">Join Scenta</p>
+      <h1 id="signup-title">Create your account</h1>
+      <p class="signin_intro">Enter your details to get started.</p>
+
+      <form class="signin_form">
+        <div class="signin_field">
+          <label for="signup-name">Your name</label>
+          <input id="signup-name" name="name" type="text"
+            autocomplete="name" required>
+        </div>
+
+        <div class="signin_field">
+          <label for="signup-email">Email address</label>
+          <input id="signup-email" name="email" type="email"
+            autocomplete="email" required>
+        </div>
+
+        <div class="signin_field">
+          <label for="signup-password">Password</label>
+          <input id="signup-password" name="password" type="password"
+            autocomplete="new-password" minlength="8" required>
+        </div>
+
+        <button class="signin_submit" type="submit">Create account</button>
+      </form>
+
+      <p class="signup_prompt">
+        Already have an account? <a href="Sign.html">Sign in</a>
+      </p>
+      <a class="signin_home_link" href="../index.html">Back to home</a>
+    </section>
+  </main>
+</body>
+</html>
