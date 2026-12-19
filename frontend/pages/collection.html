@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,7 +10,7 @@
   <title>Collections | Scenta</title>
 
   <link rel="stylesheet" href="../css/style.css">
-<link rel="stylesheet" href="../css/collection.css">
+  <link rel="stylesheet" href="../css/collection.css">
   <script src="../js/lucide.min.js" defer></script>
   <script src="../js/script.js" defer></script>
 </head>
@@ -35,11 +36,7 @@
 
         <div class="action_container">
           <div class="search_container">
-            <button
-              class="search_toggle"
-              type="button"
-              aria-label="Open search"
-              aria-expanded="false"
+            <button class="search_toggle" type="button" aria-label="Open search" aria-expanded="false"
               aria-controls="site-search">
               <i data-lucide="search"></i>
             </button>
@@ -52,9 +49,9 @@
           </div>
 
           <div class="profile_container">
-            <button type="button" aria-label="Profile">
+            <a href="signup.html" aria-label="Profile">
               <i data-lucide="user"></i>
-            </button>
+            </a>
           </div>
 
           <div class="cart_container">
@@ -64,21 +61,13 @@
           </div>
         </div>
 
-        <button
-          class="three_lines_menu_button"
-          type="button"
-          aria-label="Open menu"
-          aria-expanded="false">
+        <button class="three_lines_menu_button" type="button" aria-label="Open menu" aria-expanded="false">
           <i data-lucide="menu"></i>
         </button>
       </div>
 
       <form class="search_panel" id="site-search" role="search" hidden>
-        <input
-          id="product-search"
-          type="search"
-          placeholder="Search fragrances..."
-          aria-label="Search fragrances">
+        <input id="product-search" type="search" placeholder="Search fragrances..." aria-label="Search fragrances">
         <p class="search_feedback" aria-live="polite"></p>
       </form>
 
@@ -96,7 +85,7 @@
             <i data-lucide="heart"></i>
             <span>Wishlist</span>
           </a>
-          <a href="Sign.html">
+          <a href="signup.html">
             <i data-lucide="user"></i>
             <span>Profile</span>
           </a>
@@ -151,33 +140,99 @@
 
         <div class="collection_product_grid">
           <article class="product_card">
-            <div class="product_image_wrapper"><img src="../assets/images/product1.jpg" alt="Citrus Bloom perfume"></div>
-            <div class="product_info"><h3 class="product_name">Citrus Bloom</h3><p class="product_category">Fresh Eau de Parfum</p><div class="product_footer"><span class="product_price">₹1,999</span><button class="add_to_cart_btn" type="button" aria-label="Add Citrus Bloom to cart"><i data-lucide="shopping-cart"></i></button></div></div>
+            <div class="product_image_wrapper">
+              <img src="../assets/images/product3.jpg" alt="Citrus Bloom perfume">
+            </div>
+            <div class="product_info">
+              <h3 class="product_name">Citrus Bloom</h3>
+              <p class="product_category">Fresh Eau de Parfum</p>
+              <div class="product_footer">
+                <span class="product_price">₹1,999</span>
+                <button class="add_to_cart_btn" type="button" aria-label="Add Citrus Bloom to cart">
+                  <i data-lucide="shopping-cart"></i>
+                </button>
+              </div>
+            </div>
           </article>
 
           <article class="product_card">
-            <div class="product_image_wrapper"><img src="../assets/images/product2.jpg" alt="Ocean Mist perfume"></div>
-            <div class="product_info"><h3 class="product_name">Ocean Mist</h3><p class="product_category">Fresh Eau de Toilette</p><div class="product_footer"><span class="product_price">₹2,199</span><button class="add_to_cart_btn" type="button" aria-label="Add Ocean Mist to cart"><i data-lucide="shopping-cart"></i></button></div></div>
+            <div class="product_image_wrapper">
+              <img src="../assets/images/product7.jpg" alt="Ocean Mist perfume">
+            </div>
+            <div class="product_info">
+              <h3 class="product_name">Ocean Mist</h3>
+              <p class="product_category">Fresh Eau de Toilette</p>
+              <div class="product_footer">
+                <span class="product_price">₹2,199</span>
+                <button class="add_to_cart_btn" type="button" aria-label="Add Ocean Mist to cart">
+                  <i data-lucide="shopping-cart"></i>
+                </button>
+              </div>
+            </div>
           </article>
 
           <article class="product_card">
-            <div class="product_image_wrapper"><img src="../assets/images/product3.jpg" alt="Green Day perfume"></div>
-            <div class="product_info"><h3 class="product_name">Green Day</h3><p class="product_category">Fresh Eau de Parfum</p><div class="product_footer"><span class="product_price">₹2,299</span><button class="add_to_cart_btn" type="button" aria-label="Add Green Day to cart"><i data-lucide="shopping-cart"></i></button></div></div>
+            <div class="product_image_wrapper">
+              <img src="../assets/images/product13.jpg" alt="Green Day perfume">
+            </div>
+            <div class="product_info">
+              <h3 class="product_name">Green Day</h3>
+              <p class="product_category">Fresh Eau de Parfum</p>
+              <div class="product_footer">
+                <span class="product_price">₹2,299</span>
+                <button class="add_to_cart_btn" type="button" aria-label="Add Green Day to cart">
+                  <i data-lucide="shopping-cart"></i>
+                </button>
+              </div>
+            </div>
           </article>
 
           <article class="product_card">
-            <div class="product_image_wrapper"><img src="../assets/images/product4.jpg" alt="Lemon Grove perfume"></div>
-            <div class="product_info"><h3 class="product_name">Lemon Grove</h3><p class="product_category">Citrus Eau de Toilette</p><div class="product_footer"><span class="product_price">₹1,899</span><button class="add_to_cart_btn" type="button" aria-label="Add Lemon Grove to cart"><i data-lucide="shopping-cart"></i></button></div></div>
+            <div class="product_image_wrapper">
+              <img src="../assets/images/product10.jpg" alt="Lemon Grove perfume">
+            </div>
+            <div class="product_info">
+              <h3 class="product_name">Lemon Grove</h3>
+              <p class="product_category">Citrus Eau de Toilette</p>
+              <div class="product_footer">
+                <span class="product_price">₹1,899</span>
+                <button class="add_to_cart_btn" type="button" aria-label="Add Lemon Grove to cart">
+                  <i data-lucide="shopping-cart"></i>
+                </button>
+              </div>
+            </div>
           </article>
 
           <article class="product_card">
-            <div class="product_image_wrapper"><img src="../assets/images/product5.jpg" alt="Morning Dew perfume"></div>
-            <div class="product_info"><h3 class="product_name">Morning Dew</h3><p class="product_category">Fresh Eau de Parfum</p><div class="product_footer"><span class="product_price">₹2,499</span><button class="add_to_cart_btn" type="button" aria-label="Add Morning Dew to cart"><i data-lucide="shopping-cart"></i></button></div></div>
+            <div class="product_image_wrapper">
+              <img src="../assets/images/product5.jpg" alt="Morning Dew perfume">
+            </div>
+            <div class="product_info">
+              <h3 class="product_name">Morning Dew</h3>
+              <p class="product_category">Fresh Eau de Parfum</p>
+              <div class="product_footer">
+                <span class="product_price">₹2,499</span>
+                <button class="add_to_cart_btn" type="button" aria-label="Add Morning Dew to cart">
+                  <i data-lucide="shopping-cart"></i>
+                </button>
+              </div>
+            </div>
           </article>
 
           <article class="product_card">
-            <div class="product_image_wrapper"><img src="../assets/images/product6.jpg" alt="Cedar Air perfume"></div>
-            <div class="product_info"><h3 class="product_name">Cedar Air</h3><p class="product_category">Fresh Eau de Parfum</p><div class="product_footer"><span class="product_price">₹2,599</span><button class="add_to_cart_btn" type="button" aria-label="Add Cedar Air to cart"><i data-lucide="shopping-cart"></i></button></div></div>
+            <div class="product_image_wrapper">
+              <img src="../assets/images/product16.jpg" alt="Cedar Air perfume">
+            </div>
+            <div class="product_info">
+              <h3 class="product_name">Cedar Air</h3>
+              <p class="product_category">Fresh Eau de Parfum</p>
+              <div class="product_footer">
+                <span class="product_price">₹2,599</span>
+                <button class="add_to_cart_btn" type="button" aria-label="Add Cedar Air to cart">
+                  <i data-lucide="shopping-cart"></i>
+                </button>
+              </div>
+            </div>
           </article>
         </div>
       </div>
@@ -193,33 +248,99 @@
 
         <div class="collection_product_grid">
           <article class="product_card">
-            <div class="product_image_wrapper"><img src="../assets/images/product7.jpg" alt="Rose Veil perfume"></div>
-            <div class="product_info"><h3 class="product_name">Rose Veil</h3><p class="product_category">Floral Eau de Parfum</p><div class="product_footer"><span class="product_price">₹2,799</span><button class="add_to_cart_btn" type="button" aria-label="Add Rose Veil to cart"><i data-lucide="shopping-cart"></i></button></div></div>
+            <div class="product_image_wrapper">
+              <img src="../assets/images/product2.jpg" alt="Rose Veil perfume">
+            </div>
+            <div class="product_info">
+              <h3 class="product_name">Rose Veil</h3>
+              <p class="product_category">Floral Eau de Parfum</p>
+              <div class="product_footer">
+                <span class="product_price">₹2,799</span>
+                <button class="add_to_cart_btn" type="button" aria-label="Add Rose Veil to cart">
+                  <i data-lucide="shopping-cart"></i>
+                </button>
+              </div>
+            </div>
           </article>
 
           <article class="product_card">
-            <div class="product_image_wrapper"><img src="../assets/images/product8.jpg" alt="Jasmine Whisper perfume"></div>
-            <div class="product_info"><h3 class="product_name">Jasmine Whisper</h3><p class="product_category">Floral Eau de Parfum</p><div class="product_footer"><span class="product_price">₹2,499</span><button class="add_to_cart_btn" type="button" aria-label="Add Jasmine Whisper to cart"><i data-lucide="shopping-cart"></i></button></div></div>
+            <div class="product_image_wrapper">
+              <img src="../assets/images/product6.jpg" alt="Jasmine Whisper perfume">
+            </div>
+            <div class="product_info">
+              <h3 class="product_name">Jasmine Whisper</h3>
+              <p class="product_category">Floral Eau de Parfum</p>
+              <div class="product_footer">
+                <span class="product_price">₹2,499</span>
+                <button class="add_to_cart_btn" type="button" aria-label="Add Jasmine Whisper to cart">
+                  <i data-lucide="shopping-cart"></i>
+                </button>
+              </div>
+            </div>
           </article>
 
           <article class="product_card">
-            <div class="product_image_wrapper"><img src="../assets/images/product9.jpg" alt="Blooming Petals perfume"></div>
-            <div class="product_info"><h3 class="product_name">Blooming Petals</h3><p class="product_category">Floral Eau de Parfum</p><div class="product_footer"><span class="product_price">₹2,299</span><button class="add_to_cart_btn" type="button" aria-label="Add Blooming Petals to cart"><i data-lucide="shopping-cart"></i></button></div></div>
+            <div class="product_image_wrapper">
+              <img src="../assets/images/product18.jpg" alt="Blooming Petals perfume">
+            </div>
+            <div class="product_info">
+              <h3 class="product_name">Blooming Petals</h3>
+              <p class="product_category">Floral Eau de Parfum</p>
+              <div class="product_footer">
+                <span class="product_price">₹2,299</span>
+                <button class="add_to_cart_btn" type="button" aria-label="Add Blooming Petals to cart">
+                  <i data-lucide="shopping-cart"></i>
+                </button>
+              </div>
+            </div>
           </article>
 
           <article class="product_card">
-            <div class="product_image_wrapper"><img src="../assets/images/product10.jpg" alt="Peony Blush perfume"></div>
-            <div class="product_info"><h3 class="product_name">Peony Blush</h3><p class="product_category">Floral Eau de Parfum</p><div class="product_footer"><span class="product_price">₹2,699</span><button class="add_to_cart_btn" type="button" aria-label="Add Peony Blush to cart"><i data-lucide="shopping-cart"></i></button></div></div>
+            <div class="product_image_wrapper">
+              <img src="../assets/images/product9.jpg" alt="Peony Blush perfume">
+            </div>
+            <div class="product_info">
+              <h3 class="product_name">Peony Blush</h3>
+              <p class="product_category">Floral Eau de Parfum</p>
+              <div class="product_footer">
+                <span class="product_price">₹2,699</span>
+                <button class="add_to_cart_btn" type="button" aria-label="Add Peony Blush to cart">
+                  <i data-lucide="shopping-cart"></i>
+                </button>
+              </div>
+            </div>
           </article>
 
           <article class="product_card">
-            <div class="product_image_wrapper"><img src="../assets/images/product11.jpg" alt="Orchid Muse perfume"></div>
-            <div class="product_info"><h3 class="product_name">Orchid Muse</h3><p class="product_category">Floral Eau de Parfum</p><div class="product_footer"><span class="product_price">₹2,899</span><button class="add_to_cart_btn" type="button" aria-label="Add Orchid Muse to cart"><i data-lucide="shopping-cart"></i></button></div></div>
+            <div class="product_image_wrapper">
+              <img src="../assets/images/product12.jpg" alt="Orchid Muse perfume">
+            </div>
+            <div class="product_info">
+              <h3 class="product_name">Orchid Muse</h3>
+              <p class="product_category">Floral Eau de Parfum</p>
+              <div class="product_footer">
+                <span class="product_price">₹2,899</span>
+                <button class="add_to_cart_btn" type="button" aria-label="Add Orchid Muse to cart">
+                  <i data-lucide="shopping-cart"></i>
+                </button>
+              </div>
+            </div>
           </article>
 
           <article class="product_card">
-            <div class="product_image_wrapper"><img src="../assets/images/product12.jpg" alt="Lavender Haze perfume"></div>
-            <div class="product_info"><h3 class="product_name">Lavender Haze</h3><p class="product_category">Floral Eau de Parfum</p><div class="product_footer"><span class="product_price">₹2,399</span><button class="add_to_cart_btn" type="button" aria-label="Add Lavender Haze to cart"><i data-lucide="shopping-cart"></i></button></div></div>
+            <div class="product_image_wrapper">
+              <img src="../assets/images/product15.jpg" alt="Lavender Haze perfume">
+            </div>
+            <div class="product_info">
+              <h3 class="product_name">Lavender Haze</h3>
+              <p class="product_category">Floral Eau de Parfum</p>
+              <div class="product_footer">
+                <span class="product_price">₹2,399</span>
+                <button class="add_to_cart_btn" type="button" aria-label="Add Lavender Haze to cart">
+                  <i data-lucide="shopping-cart"></i>
+                </button>
+              </div>
+            </div>
           </article>
         </div>
       </div>
@@ -235,33 +356,99 @@
 
         <div class="collection_product_grid">
           <article class="product_card">
-            <div class="product_image_wrapper"><img src="../assets/images/product13.jpg" alt="Amber Noir perfume"></div>
-            <div class="product_info"><h3 class="product_name">Amber Noir</h3><p class="product_category">Warm Eau de Parfum</p><div class="product_footer"><span class="product_price">₹2,499</span><button class="add_to_cart_btn" type="button" aria-label="Add Amber Noir to cart"><i data-lucide="shopping-cart"></i></button></div></div>
+            <div class="product_image_wrapper">
+              <img src="../assets/images/product1.jpg" alt="Amber Noir perfume">
+            </div>
+            <div class="product_info">
+              <h3 class="product_name">Amber Noir</h3>
+              <p class="product_category">Warm Eau de Parfum</p>
+              <div class="product_footer">
+                <span class="product_price">₹2,499</span>
+                <button class="add_to_cart_btn" type="button" aria-label="Add Amber Noir to cart">
+                  <i data-lucide="shopping-cart"></i>
+                </button>
+              </div>
+            </div>
           </article>
 
           <article class="product_card">
-            <div class="product_image_wrapper"><img src="../assets/images/product14.jpg" alt="Oud Reserve perfume"></div>
-            <div class="product_info"><h3 class="product_name">Oud Reserve</h3><p class="product_category">Woody Eau de Parfum</p><div class="product_footer"><span class="product_price">₹3,499</span><button class="add_to_cart_btn" type="button" aria-label="Add Oud Reserve to cart"><i data-lucide="shopping-cart"></i></button></div></div>
+            <div class="product_image_wrapper">
+              <img src="../assets/images/product4.jpg" alt="Oud Reserve perfume">
+            </div>
+            <div class="product_info">
+              <h3 class="product_name">Oud Reserve</h3>
+              <p class="product_category">Woody Eau de Parfum</p>
+              <div class="product_footer">
+                <span class="product_price">₹3,499</span>
+                <button class="add_to_cart_btn" type="button" aria-label="Add Oud Reserve to cart">
+                  <i data-lucide="shopping-cart"></i>
+                </button>
+              </div>
+            </div>
           </article>
 
           <article class="product_card">
-            <div class="product_image_wrapper"><img src="../assets/images/product15.jpg" alt="Velvet Woods perfume"></div>
-            <div class="product_info"><h3 class="product_name">Velvet Woods</h3><p class="product_category">Woody Eau de Parfum</p><div class="product_footer"><span class="product_price">₹3,199</span><button class="add_to_cart_btn" type="button" aria-label="Add Velvet Woods to cart"><i data-lucide="shopping-cart"></i></button></div></div>
+            <div class="product_image_wrapper">
+              <img src="../assets/images/product8.jpg" alt="Velvet Woods perfume">
+            </div>
+            <div class="product_info">
+              <h3 class="product_name">Velvet Woods</h3>
+              <p class="product_category">Woody Eau de Parfum</p>
+              <div class="product_footer">
+                <span class="product_price">₹3,199</span>
+                <button class="add_to_cart_btn" type="button" aria-label="Add Velvet Woods to cart">
+                  <i data-lucide="shopping-cart"></i>
+                </button>
+              </div>
+            </div>
           </article>
 
           <article class="product_card">
-            <div class="product_image_wrapper"><img src="../assets/images/product16.jpg" alt="Vanilla Ember perfume"></div>
-            <div class="product_info"><h3 class="product_name">Vanilla Ember</h3><p class="product_category">Warm Eau de Parfum</p><div class="product_footer"><span class="product_price">₹2,899</span><button class="add_to_cart_btn" type="button" aria-label="Add Vanilla Ember to cart"><i data-lucide="shopping-cart"></i></button></div></div>
+            <div class="product_image_wrapper">
+              <img src="../assets/images/product11.jpg" alt="Vanilla Ember perfume">
+            </div>
+            <div class="product_info">
+              <h3 class="product_name">Vanilla Ember</h3>
+              <p class="product_category">Warm Eau de Parfum</p>
+              <div class="product_footer">
+                <span class="product_price">₹2,899</span>
+                <button class="add_to_cart_btn" type="button" aria-label="Add Vanilla Ember to cart">
+                  <i data-lucide="shopping-cart"></i>
+                </button>
+              </div>
+            </div>
           </article>
 
           <article class="product_card">
-            <div class="product_image_wrapper"><img src="../assets/images/product17.jpg" alt="Spiced Saffron perfume"></div>
-            <div class="product_info"><h3 class="product_name">Spiced Saffron</h3><p class="product_category">Warm Eau de Parfum</p><div class="product_footer"><span class="product_price">₹3,299</span><button class="add_to_cart_btn" type="button" aria-label="Add Spiced Saffron to cart"><i data-lucide="shopping-cart"></i></button></div></div>
+            <div class="product_image_wrapper">
+              <img src="../assets/images/product14.jpg" alt="Spiced Saffron perfume">
+            </div>
+            <div class="product_info">
+              <h3 class="product_name">Spiced Saffron</h3>
+              <p class="product_category">Warm Eau de Parfum</p>
+              <div class="product_footer">
+                <span class="product_price">₹3,299</span>
+                <button class="add_to_cart_btn" type="button" aria-label="Add Spiced Saffron to cart">
+                  <i data-lucide="shopping-cart"></i>
+                </button>
+              </div>
+            </div>
           </article>
 
           <article class="product_card">
-            <div class="product_image_wrapper"><img src="../assets/images/product18.jpg" alt="Midnight Cedar perfume"></div>
-            <div class="product_info"><h3 class="product_name">Midnight Cedar</h3><p class="product_category">Woody Eau de Parfum</p><div class="product_footer"><span class="product_price">₹3,099</span><button class="add_to_cart_btn" type="button" aria-label="Add Midnight Cedar to cart"><i data-lucide="shopping-cart"></i></button></div></div>
+            <div class="product_image_wrapper">
+              <img src="../assets/images/product17.jpg" alt="Midnight Cedar perfume">
+            </div>
+            <div class="product_info">
+              <h3 class="product_name">Midnight Cedar</h3>
+              <p class="product_category">Woody Eau de Parfum</p>
+              <div class="product_footer">
+                <span class="product_price">₹3,099</span>
+                <button class="add_to_cart_btn" type="button" aria-label="Add Midnight Cedar to cart">
+                  <i data-lucide="shopping-cart"></i>
+                </button>
+              </div>
+            </div>
           </article>
         </div>
       </div>
@@ -269,61 +456,62 @@
   </main>
 
   <footer class="site_footer">
-  <div class="container footer_container">
-    <div class="footer_main">
-      <div class="footer_brand_block">
-        <a href="index.html" class="footer_brand">Scenta</a>
-        <p>
-          Discover fragrances for different moods, moments, and personal styles.
-          Find a scent that feels like you.
-        </p>
+    <div class="container footer_container">
+      <div class="footer_main">
+        <div class="footer_brand_block">
+          <a href="../index.html" class="footer_brand">Scenta</a>
+          <p>
+            Discover fragrances for different moods, moments, and personal styles.
+            Find a scent that feels like you.
+          </p>
 
-        <div class="footer_socials" aria-label="Social media">
-          <a href="#" aria-label="Instagram">ig</a>
-          <a href="#" aria-label="YouTube">yt</a>
-          <a href="#" aria-label="LinkedIn">in</a>
-          <a href="#" aria-label="X">x</a>
+          <div class="footer_socials" aria-label="Social media">
+            <a href="#" aria-label="Instagram">ig</a>
+            <a href="#" aria-label="YouTube">yt</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="X">x</a>
+          </div>
+
+          <p class="footer_discover_label">Looking for your next fragrance?</p>
+          <a class="footer_discover_link" href="collection.html">
+            Explore our collections <span aria-hidden="true">↗</span>
+          </a>
         </div>
 
-        <p class="footer_discover_label">Looking for your next fragrance?</p>
-        <a class="footer_discover_link" href="pages/collection.html">
-          Explore our collections <span aria-hidden="true">↗</span>
-        </a>
+        <nav class="footer_link_column" aria-label="Shop links">
+          <h2>Shop</h2>
+          <a href="shop.html">All fragrances</a>
+          <a href="collection.html">Collections</a>
+          <a href="../index.html#best-sellers-title">Best sellers</a>
+        </nav>
+
+        <nav class="footer_link_column" aria-label="Company links">
+          <h2>Scenta</h2>
+          <a href="about.html">About us</a>
+          <a href="contact.html">Contact us</a>
+          <a href="signup.html">My account</a>
+        </nav>
+
+        <nav class="footer_link_column" aria-label="Help links">
+          <h2>Help</h2>
+          <a href="contact.html">Order questions</a>
+          <a href="contact.html">Fragrance advice</a>
+          <a href="contact.html">Get support</a>
+        </nav>
       </div>
 
-      <nav class="footer_link_column" aria-label="Shop links">
-        <h2>Shop</h2>
-        <a href="pages/shop.html">All fragrances</a>
-        <a href="pages/collection.html">Collections</a>
-        <a href="index.html#best-sellers-title">Best sellers</a>
-      </nav>
+      <div class="footer_chevron" aria-hidden="true">⌄</div>
 
-      <nav class="footer_link_column" aria-label="Company links">
-        <h2>Scenta</h2>
-        <a href="pages/about.html">About us</a>
-        <a href="pages/contact.html">Contact us</a>
-        <a href="pages/Sign.html">My account</a>
-      </nav>
-
-      <nav class="footer_link_column" aria-label="Help links">
-        <h2>Help</h2>
-        <a href="pages/contact.html">Order questions</a>
-        <a href="pages/contact.html">Fragrance advice</a>
-        <a href="pages/contact.html">Get support</a>
-      </nav>
-    </div>
-
-    <div class="footer_chevron" aria-hidden="true">⌄</div>
-
-    <div class="footer_bottom">
-      <p>© 2026 Scenta. All rights reserved.</p>
-      <div class="footer_bottom_links">
-        <a href="pages/contact.html">Contact</a>
-        <a href="pages/about.html">About Scenta</a>
-        <a href="pages/shop.html">Shop</a>
+      <div class="footer_bottom">
+        <p>© 2026 Scenta. All rights reserved.</p>
+        <div class="footer_bottom_links">
+          <a href="contact.html">Contact</a>
+          <a href="about.html">About Scenta</a>
+          <a href="shop.html">Shop</a>
+        </div>
       </div>
     </div>
-  </div>
-</footer>
+  </footer>
 </body>
+
 </html>

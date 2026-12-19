@@ -3,84 +3,233 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact Us </title>
-</head>
-<body>
-  <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Contact — Scenta</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/contact.css">
-</head>
-<body>
+  <meta name="description" content="Contact Scenta for fragrance and order enquiries.">
+  <meta name="theme-color" content="#e2f1e4">
 
-  <header class="topbar">
-    <a class="brand" href="/index.html">
-      <img src="/assets/icons/mainwebsitelogo.png" alt="Scenta logo">
-      <span>Scenta</span>
-    </a>
-    <nav class="nav">
-      <a href="/index.html">Home</a>
-      <a href="/shop.html">Shop</a>
-      <a href="/collections.html">Collections</a>
-      <a href="/about.html">About</a>
-      <a href="/contact.html">Contact</a><a href=""></a>
-    </nav>
+  <title>Contact Us | Scenta</title>
+
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/contact.css">
+
+  <script src="../js/lucide.min.js" defer></script>
+  <script src="../js/script.js" defer></script>
+</head>
+
+<body class="contact_page">
+  <header>
+    <div class="container">
+      <div class="header_container">
+        <a href="../index.html" class="logo_container" aria-label="Scenta home">
+          <img src="../assets/icons/mainwebsitelogo.png" alt="">
+          <span class="website_name">Scenta</span>
+        </a>
+
+        <nav class="nevigation_container" aria-label="Main navigation">
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="collection.html">Collections</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html" aria-current="page">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="action_container">
+          <div class="search_container">
+            <button class="search_toggle" type="button" aria-label="Open search"
+              aria-expanded="false" aria-controls="site-search">
+              <i data-lucide="search"></i>
+            </button>
+          </div>
+
+          <div class="wishlist_container">
+            <button type="button" aria-label="Wishlist">
+              <i data-lucide="heart"></i>
+            </button>
+          </div>
+
+          <div class="profile_container">
+            <a href="Sign.html" aria-label="Profile">
+              <i data-lucide="user"></i>
+            </a>
+          </div>
+
+          <div class="cart_container">
+            <button type="button" aria-label="Shopping cart">
+              <i data-lucide="shopping-cart"></i>
+            </button>
+          </div>
+        </div>
+
+        <button class="three_lines_menu_button" type="button"
+          aria-label="Open menu" aria-expanded="false">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+
+      <form class="search_panel" id="site-search" role="search" hidden>
+        <input id="product-search" type="search"
+          placeholder="Search fragrances..." aria-label="Search fragrances">
+        <p class="search_feedback" aria-live="polite"></p>
+      </form>
+
+      <nav class="mobile_hover_response_menu" aria-label="Mobile navigation">
+        <ul class="mobile_nav_list">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="collection.html">Collections</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="mobile_menu_actions">
+          <a href="Sign.html">
+            <i data-lucide="user"></i><span>Profile</span>
+          </a>
+        </div>
+      </nav>
+    </div>
   </header>
 
-  <main class="contact">
-
-    <section class="contact-intro">
-      <p class="eyebrow">Contact us</p>
-      <h1>We'd love to hear from you</h1>
-      <p class="sub">Questions about a fragrance, an order, or a gift? Send us a message and we'll reply within one working day.</p>
-
-      <ul class="details">
-        <li><strong>Email</strong><span>hello@scenta.com</span></li>
-        <li><strong>Phone</strong><span>+91 00000 00000</span></li>
-        <li><strong>Address</strong><span>Your store address here</span></li>
-        <li><strong>Hours</strong><span>Mon – Sat, 10:00 AM – 7:00 PM</span></li>
-      </ul>
+  <main>
+    <section class="contact_hero">
+      <div class="container">
+        <p class="contact_eyebrow">Contact Scenta</p>
+        <h1>We’d love to hear from you.</h1>
+        <p>Questions about a fragrance, an order, or a gift? Get in touch.</p>
+      </div>
     </section>
 
-    <section class="contact-form">
-      <form action="#" method="post">
-        <div class="field">
-          <label for="name">Full name</label>
-          <input id="name" name="name" type="text" required>
+    <section class="contact_section">
+      <div class="container">
+        <div class="contact_layout">
+          <div class="contact_info">
+            <p class="contact_eyebrow">Contact details</p>
+            <h2>How can we help?</h2>
+            <p class="contact_intro_text">
+              Tell us what you’re looking for. We can help with fragrance
+              questions, gift ideas, and order enquiries.
+            </p>
+
+            <div class="contact_details">
+              <div class="contact_detail_item">
+                <span class="contact_icon" aria-hidden="true">
+                  <i data-lucide="mail"></i>
+                </span>
+                <div>
+                  <h3>Email</h3>
+                  <a href="mailto:hello@scenta.example">hello@scenta.example</a>
+                </div>
+              </div>
+
+              <div class="contact_detail_item">
+                <span class="contact_icon" aria-hidden="true">
+                  <i data-lucide="clock-3"></i>
+                </span>
+                <div>
+                  <h3>Support hours</h3>
+                  <p>Monday to Saturday, 10 AM to 7 PM</p>
+                </div>
+              </div>
+            </div>
+
+            <a class="contact_collection_link" href="collection.html">
+              Explore our collections <span aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <div class="contact_form_panel">
+            <h2>Send a message</h2>
+            <p class="contact_form_intro">Fill in the details below.</p>
+
+            <form id="contact-form" class="contact_form">
+              <div class="contact_field">
+                <label for="contact-name">Full name</label>
+                <input id="contact-name" name="name" type="text"
+                  autocomplete="name" placeholder="Your name" required>
+              </div>
+
+              <div class="contact_field">
+                <label for="contact-email">Email address</label>
+                <input id="contact-email" name="email" type="email"
+                  autocomplete="email" placeholder="you@example.com" required>
+              </div>
+
+              <div class="contact_field">
+                <label for="contact-subject">Subject</label>
+                <select id="contact-subject" name="subject" required>
+                  <option value="">Select a topic</option>
+                  <option value="fragrance">Fragrance question</option>
+                  <option value="order">Order enquiry</option>
+                  <option value="gift">Gift advice</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="contact_field">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" name="message" rows="5"
+                  placeholder="How can we help?" required></textarea>
+              </div>
+
+              <button type="submit" class="contact_submit_button">
+                Send message <i data-lucide="send" aria-hidden="true"></i>
+              </button>
+
+              <p id="contact-status" role="status"></p>
+            </form>
+          </div>
         </div>
-
-        <div class="field">
-          <label for="email">Email</label>
-          <input id="email" name="email" type="email" required>
-        </div> 
-
-        <div class="field">
-          <label for="subject">Subject</label>
-          <input id="subject" name="subject" type="text">
-        </div>
-
-        <div class="field">
-          <label for="message">Message</label>
-          <textarea id="message" name="message" rows="5" required></textarea>
-        </div>
-
-        <button type="submit">Send message</button>
-      </form>
+      </div>
     </section>
-
   </main>
 
-  <footer class="footer">
-    © 2026 Scenta. All rights reserved.
+  <footer class="site_footer">
+    <div class="container footer_container">
+      <div class="footer_main">
+        <div class="footer_brand_block">
+          <a href="../index.html" class="footer_brand">Scenta</a>
+          <p>Discover fragrances for different moods, moments, and personal styles.</p>
+        </div>
+
+        <nav class="footer_link_column" aria-label="Shop links">
+          <h2>Shop</h2>
+          <a href="shop.html">All fragrances</a>
+          <a href="collection.html">Collections</a>
+          <a href="../index.html#best-sellers-title">Best sellers</a>
+        </nav>
+
+        <nav class="footer_link_column" aria-label="Company links">
+          <h2>Scenta</h2>
+          <a href="about.html">About us</a>
+          <a href="contact.html">Contact us</a>
+          <a href="Sign.html">My account</a>
+        </nav>
+
+        <nav class="footer_link_column" aria-label="Help links">
+          <h2>Help</h2>
+          <a href="contact.html">Order questions</a>
+          <a href="contact.html">Fragrance advice</a>
+        </nav>
+      </div>
+
+      <div class="footer_bottom">
+        <p>© 2026 Scenta. All rights reserved.</p>
+        <div class="footer_bottom_links">
+          <a href="contact.html">Contact</a>
+          <a href="about.html">About Scenta</a>
+          <a href="shop.html">Shop</a>
+        </div>
+      </div>
+    </div>
   </footer>
 
+  <script>
+    document.getElementById("contact-form").addEventListener("submit", function (event) {
+      event.preventDefault();
+      document.getElementById("contact-status").textContent =
+        "Message sending is not connected yet. Your message has not been sent.";
+    });
+  </script>
 </body>
 </html>
-</body>
-</html> 
