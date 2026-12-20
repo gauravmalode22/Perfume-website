@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart | Scenta</title>
+
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/cart.css">
+  <link rel="stylesheet" href="../css/signup.css">
+
+  <script src="../js/lucide.min.js" defer></script>
+  <script src="../js/script.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <div class="header_container">
+        <a href="../index.html" class="logo_container" aria-label="Scenta home">
+          <img src="../assets/icons/mainwebsitelogo.png" alt="">
+          <span class="website_name">Scenta</span>
+        </a>
+
+        <nav class="nevigation_container" aria-label="Main navigation">
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="collection.html">Collections</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="action_container">
+          <div class="search_container">
+            <button class="search_toggle" type="button" aria-label="Open search"
+              aria-expanded="false" aria-controls="site-search">
+              <i data-lucide="search"></i>
+            </button>
+          </div>
+          <div class="wishlist_container">
+            <button type="button" aria-label="Wishlist"><i data-lucide="heart"></i></button>
+          </div>
+          <div class="profile_container">
+            <a href="Sign.html" aria-label="Profile"><i data-lucide="user"></i></a>
+          </div>
+          <div class="cart_container">
+            <button type="button" aria-label="Shopping cart" aria-current="page">
+              <i data-lucide="shopping-cart"></i>
+            </button>
+          </div>
+        </div>
+
+        <button class="three_lines_menu_button" type="button"
+          aria-label="Open menu" aria-expanded="false">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+
+      <form class="search_panel" id="site-search" role="search" hidden>
+        <input id="product-search" type="search"
+          placeholder="Search fragrances..." aria-label="Search fragrances">
+        <p class="search_feedback" aria-live="polite"></p>
+      </form>
+
+      <nav class="mobile_hover_response_menu" aria-label="Mobile navigation">
+        <ul class="mobile_nav_list">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="collection.html">Collections</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="mobile_menu_actions">
+          <a href="Sign.html"><i data-lucide="user"></i><span>Profile</span></a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="cart_page">
+    <section class="cart_intro">
+      <div class="container">
+        <p class="section_subtitle">Your selection</p>
+        <h1>Shopping cart</h1>
+        <p>Review your fragrances before placing your order.</p>
+      </div>
+    </section>
+
+    <div class="container cart_layout">
+      <section class="cart_items" aria-labelledby="cart-items-title">
+        <h2 id="cart-items-title">Selected fragrances</h2>
+
+        <article class="cart_item">
+          <img src="../assets/images/product1.jpg" alt="Amber Noir perfume">
+          <div class="cart_item_info">
+            <h3>Amber Noir</h3>
+            <p>Warm Eau de Parfum</p>
+            <strong>₹2,499</strong>
+          </div>
+          <span class="cart_quantity">Qty: 1</span>
+        </article>
+
+        <article class="cart_item">
+          <img src="../assets/images/product2.jpg" alt="Rose Veil perfume">
+          <div class="cart_item_info">
+            <h3>Rose Veil</h3>
+            <p>Floral Eau de Parfum</p>
+            <strong>₹2,799</strong>
+          </div>
+          <span class="cart_quantity">Qty: 1</span>
+        </article>
+
+        <a href="shop.html" class="cart_back_link">← Continue shopping</a>
+      </section>
+
+      <aside class="cart_summary">
+        <h2>Order summary</h2>
+        <div class="cart_summary_row">
+          <span>Subtotal</span>
+          <span>₹5,298</span>
+        </div>
+        <div class="cart_summary_row">
+          <span>Shipping</span>
+          <span>Calculated at checkout</span>
+        </div>
+        <div class="cart_summary_total">
+          <span>Subtotal</span>
+          <strong>₹5,298</strong>
+        </div>
+        <button class="cart_checkout" type="button" disabled>
+          Proceed to checkout
+        </button>
+        <p class="cart_note">Checkout will be available when payments are connected.</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="home_footer">
+
+  <!-- Top benefits bar -->
+  <div class="hf_benefits">
+    <div class="hf_inner hf_benefits_inner">
+
+      <a href="../frontend/pages/shop.html" class="hf_benefit">
+        <i data-lucide="spray-can" aria-hidden="true"></i>
+        <span>Explore fragrances</span>
+      </a>
+
+      <a href="../frontend/pages/collection.html" class="hf_benefit">
+        <i data-lucide="layers" aria-hidden="true"></i>
+        <span>Browse scent collections</span>
+      </a>
+
+      <a href="../frontend/pages/contact.html" class="hf_benefit">
+        <i data-lucide="headphones" aria-hidden="true"></i>
+        <span>Contact support</span>
+      </a>
+
+    </div>
+  </div>
+
+  <!-- Main footer -->
+  <div class="hf_inner hf_main">
+
+    <div class="hf_brand">
+      <a href="index.html" class="hf_logo">
+        <img src="assets/icons/mainwebsitelogo.png" alt="">
+        <span>Scenta</span>
+      </a>
+      <p>Find a fragrance that feels like you.</p>
+    </div>
+
+    <div class="hf_social">
+      <h2>Find us on social media</h2>
+
+      <div class="hf_social_icons">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="X">X</a>
+        <a href="#" aria-label="LinkedIn">in</a>
+      </div>
+    </div>
+
+    <nav class="hf_links" aria-label="Browse">
+      <h2>Browse</h2>
+      <a href="../frontend/pages/shop.html">All fragrances</a>
+      <a href="../frontend/pages/collection.html">Collections</a>
+      <a href="#best-sellers-title">Best sellers</a>
+    </nav>
+
+    <nav class="hf_links" aria-label="Company">
+      <h2>Company</h2>
+      <a href="../frontend/pages/about.html">About us</a>
+      <a href="../frontend/pages/contact.html">Contact us</a>
+      <a href="../frontend/pages/Sign.html">My account</a>
+    </nav>
+
+    <nav class="hf_links" aria-label="Help">
+      <h2>Help &amp; support</h2>
+      <a href="../frontend/pages/contact.html">Order enquiries</a>
+      <a href="../frontend/pages/contact.html">Fragrance advice</a>
+      <a href="../frontend/pages/contact.html">Get support</a>
+    </nav>
+
+  </div>
+
+  <!-- Bottom copyright bar -->
+  <div class="hf_bottom">
+    <div class="hf_inner">
+      <p>&copy; 2026 Scenta. All rights reserved.</p>
+    </div>
+  </div>
+
+</footer>
+</body>
+</html>
