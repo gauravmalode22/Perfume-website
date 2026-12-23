@@ -22,6 +22,7 @@ body{
 header{
     position: relative;
     z-index: 1000;
+    background-color: var(--background-color);
 }
 .container{
   width: 100%;
@@ -30,13 +31,17 @@ header{
   max-width: 1280px;
 
 }
+
+
 .header_container{
   min-height: 80px;
   display: flex;
   justify-content: space-between;
   overflow: visible;
+  position: relative;
   align-items: center;
   padding: 20px;
+  
 }
 .logo_container{
     display: flex;
@@ -154,9 +159,7 @@ header{
     visibility: visible;
 }
 /* Header container and search product code  */
-.header_container {
-  position: relative;
-}
+
 
 .search_panel {
   position: absolute;

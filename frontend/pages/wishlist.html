@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore your saved Scenta fragrances.">
+  <meta name="theme-color" content="#e2f1e4">
+
+  <title>My Wishlist | Scenta</title>
+
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/wishlist.css">
+
+  <script src="../js/lucide.min.js" defer></script>
+  <script src="../js/script.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="header_container">
+
+        <a href="../index.html" class="logo_container" aria-label="Scenta home">
+          <img src="../assets/icons/mainwebsitelogo.png" alt="">
+          <span class="website_name">Scenta</span>
+        </a>
+
+        <nav class="nevigation_container" aria-label="Main navigation">
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="collection.html">Collections</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="action_container">
+
+          <div class="search_container">
+            <button class="search_toggle" type="button"
+              aria-label="Open search" aria-expanded="false"
+              aria-controls="site-search">
+              <i data-lucide="search"></i>
+            </button>
+          </div>
+
+          <div class="wishlist_container">
+            <a href="wishlist.html" aria-label="My wishlist"
+              aria-current="page" title="My wishlist">
+              <i data-lucide="heart"></i>
+            </a>
+          </div>
+
+          <div class="profile_container">
+            <a href="profile.html" aria-label="My profile" title="My profile">
+              <i data-lucide="user"></i>
+            </a>
+          </div>
+
+          <div class="cart_container">
+            <a href="cart.html" aria-label="Shopping cart" title="Shopping cart">
+              <i data-lucide="shopping-cart"></i>
+            </a>
+          </div>
+
+        </div>
+
+        <button class="three_lines_menu_button" type="button"
+          aria-label="Open menu" aria-expanded="false">
+          <i data-lucide="menu"></i>
+        </button>
+
+      </div>
+
+      <!-- Search -->
+      <form class="search_panel" id="site-search" role="search" hidden>
+        <input id="product-search" type="search"
+          placeholder="Search fragrances..."
+          aria-label="Search fragrances">
+        <p class="search_feedback" aria-live="polite"></p>
+      </form>
+
+      <!-- Mobile navigation -->
+      <nav class="mobile_hover_response_menu" aria-label="Mobile navigation">
+        <ul class="mobile_nav_list">
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="collection.html">Collections</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <div class="mobile_menu_actions">
+          <a href="wishlist.html" aria-current="page">
+            <i data-lucide="heart"></i>
+            <span>Wishlist</span>
+          </a>
+
+          <a href="profile.html">
+            <i data-lucide="user"></i>
+            <span>Profile</span>
+          </a>
+
+          <a href="cart.html">
+            <i data-lucide="shopping-cart"></i>
+            <span>Cart</span>
+          </a>
+        </div>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- Wishlist section -->
+  <main class="wishlist_page">
+    <div class="wishlist_inner">
+
+      <div class="wishlist_heading">
+        <p>YOUR COLLECTION</p>
+        <h1>My Wishlist</h1>
+        <span>Your saved fragrances, all in one place.</span>
+      </div>
+
+      <div class="wishlist_grid">
+
+        <!-- Product 1 -->
+        <article class="wishlist_card">
+          <img src="../assets/images/product1.jpg"
+            alt="Amber Noir perfume">
+
+          <div class="wishlist_info">
+            <h2>Amber Noir</h2>
+            <p>Warm Eau de Parfum</p>
+            <strong>₹2,499</strong>
+            <a href="shop.html">Explore shop →</a>
+          </div>
+        </article>
+
+        <!-- Product 2 -->
+        <article class="wishlist_card">
+          <img src="../assets/images/product2.jpg"
+            alt="Rose Veil perfume">
+
+          <div class="wishlist_info">
+            <h2>Rose Veil</h2>
+            <p>Floral Eau de Parfum</p>
+            <strong>₹2,799</strong>
+            <a href="shop.html">Explore shop →</a>
+          </div>
+        </article>
+
+        <!-- Product 3 -->
+        <article class="wishlist_card">
+          <img src="../assets/images/product3.jpg"
+            alt="Citrus Bloom perfume">
+
+          <div class="wishlist_info">
+            <h2>Citrus Bloom</h2>
+            <p>Fresh Eau de Parfum</p>
+            <strong>₹1,999</strong>
+            <a href="shop.html">Explore shop →</a>
+          </div>
+        </article>
+
+      </div>
+
+      <a class="wishlist_back" href="shop.html">
+        ← Continue shopping
+      </a>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site_footer">
+    <div class="container footer_container">
+
+      <div class="footer_main">
+
+        <div class="footer_brand_block">
+          <a href="../index.html" class="footer_brand">Scenta</a>
+          <p>
+            Discover fragrances for different moods, moments,
+            and personal styles.
+          </p>
+        </div>
+
+        <nav class="footer_link_column" aria-label="Shop links">
+          <h2>Shop</h2>
+          <a href="shop.html">All fragrances</a>
+          <a href="collection.html">Collections</a>
+          <a href="../index.html#best-sellers-title">Best sellers</a>
+        </nav>
+
+        <nav class="footer_link_column" aria-label="Company links">
+          <h2>Scenta</h2>
+          <a href="about.html">About us</a>
+          <a href="contact.html">Contact us</a>
+          <a href="profile.html">My profile</a>
+        </nav>
+
+        <nav class="footer_link_column" aria-label="Support links">
+          <h2>Help</h2>
+          <a href="contact.html">Order enquiries</a>
+          <a href="contact.html">Fragrance advice</a>
+        </nav>
+
+      </div>
+
+      <div class="footer_bottom">
+        <p>© 2026 Scenta. All rights reserved.</p>
+
+        <div class="footer_bottom_links">
+          <a href="contact.html">Contact</a>
+          <a href="about.html">About</a>
+          <a href="shop.html">Shop</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>

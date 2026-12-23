@@ -1,0 +1,290 @@
+.account_page {
+  background: #faf8f4;
+  color: #24382d;
+  padding: 48px 20px 80px;
+}
+
+.account_layout {
+  max-width: 1080px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 190px minmax(0, 1fr);
+  gap: 48px;
+  align-items: start;
+}
+
+/* Sidebar */
+
+.account_sidebar nav {
+  display: grid;
+  gap: 5px;
+}
+
+.account_sidebar a {
+  display: block;
+  padding: 10px 12px;
+  color: #625b53;
+  font-size: 0.94rem;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.account_sidebar a:hover {
+  background: #e2f1e4;
+  color: #24382d;
+}
+
+.account_sidebar .account_active {
+  background: #e2f1e4;
+  color: #24382d;
+  font-weight: 600;
+}
+
+.account_sidebar .account_signin {
+  margin-top: 20px;
+  border-top: 1px solid #dedbd3;
+  border-radius: 0;
+}
+
+/* Welcome */
+
+.account_welcome {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding-bottom: 26px;
+  border-bottom: 1px solid #dedbd3;
+}
+
+.account_welcome h1 {
+  margin: 0 0 8px;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.15;
+  color: #24382d;
+}
+
+.account_welcome p {
+  color: #756b58;
+  font-size: 0.93rem;
+}
+
+.account_outline_btn {
+  display: inline-block;
+  padding: 10px 16px;
+  border: 1px solid #b6a284;
+  border-radius: 6px;
+  color: #24382d;
+  background: transparent;
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.account_outline_btn:hover {
+  background: #e2f1e4;
+}
+
+/* Sections */
+
+.account_section {
+  margin-top: 32px;
+  scroll-margin-top: 24px;
+}
+
+.account_section h2 {
+  margin: 0 0 16px;
+  color: #24382d;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+/* Active order */
+
+.account_order {
+  overflow: hidden;
+  border: 1px solid #e2ddd4;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.account_order_header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 16px 18px;
+  border-bottom: 1px solid #eee9e1;
+}
+
+.order_status {
+  padding: 5px 10px;
+  border-radius: 20px;
+  background: #e2f1e4;
+  color: #405b49;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.account_order_body {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 18px;
+}
+
+.account_order_body img {
+  width: 58px;
+  height: 65px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.account_order_info {
+  flex: 1;
+}
+
+.account_order_info h3 {
+  margin: 0 0 4px;
+  font-size: 1rem;
+}
+
+.account_order_info p,
+.account_track p {
+  color: #756b58;
+  font-size: 0.86rem;
+}
+
+.account_track summary {
+  list-style: none;
+}
+
+.account_track summary::-webkit-details-marker {
+  display: none;
+}
+
+.account_track p {
+  margin-top: 8px;
+}
+
+/* Saved fragrances */
+
+.account_saved_grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.account_saved_card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 9px;
+  background: #eee8df;
+}
+
+.account_saved_card h3 {
+  margin: 12px 0 4px;
+  font-size: 1rem;
+}
+
+.account_saved_card p {
+  margin: 0 0 6px;
+  color: #756b58;
+  font-size: 0.85rem;
+}
+
+.account_saved_card strong {
+  display: block;
+  font-size: 0.95rem;
+}
+
+.account_saved_card a {
+  display: inline-block;
+  margin-top: 9px;
+  color: #8b6f47;
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+
+.account_saved_card a:hover {
+  text-decoration: underline;
+}
+
+/* Scent profile */
+
+.account_scent_tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.account_scent_tags span {
+  padding: 8px 16px;
+  border: 1px solid #cbd8cc;
+  border-radius: 20px;
+  background: #e2f1e4;
+  color: #24382d;
+  font-size: 0.9rem;
+}
+
+/* Settings */
+
+.account_settings {
+  padding: 18px;
+  border: 1px solid #e2ddd4;
+  border-radius: 10px;
+  background: #fff;
+}
+
+.account_settings p {
+  margin-bottom: 14px;
+  color: #625b53;
+  line-height: 1.6;
+}
+
+/* Tablet */
+
+@media (max-width: 850px) {
+  .account_layout {
+    grid-template-columns: 155px minmax(0, 1fr);
+    gap: 24px;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 650px) {
+  .account_page {
+    padding: 28px 16px 50px;
+  }
+
+  .account_layout {
+    grid-template-columns: 1fr;
+  }
+
+  .account_sidebar nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+
+  .account_sidebar a {
+    font-size: 0.85rem;
+    padding: 8px;
+  }
+
+  .account_saved_grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .account_order_body {
+    flex-wrap: wrap;
+  }
+}
