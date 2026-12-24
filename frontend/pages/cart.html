@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart</title>
+  <link rel="stylesheet" href="../css/cart.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <div class="header_container">
+
+        <a href="index.html" class="logo_container" aria-label="Scenta home">
+          <img src="assets/icons/mainwebsitelogo.png" alt="">
+          <span class="website_name">Scenta</span>
+        </a>
+
+        <nav class="nevigation_container" aria-label="Main navigation">
+          <ul>
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="pages/shop.html">Shop</a></li>
+            <li><a href="pages/collection.html">Collections</a></li>
+            <li><a href="pages/about.html">About</a></li>
+            <li><a href="pages/contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="action_container">
+          <div class="search_container">
+            <button class="search_toggle" type="button" aria-label="Open search" aria-expanded="false"
+              aria-controls="site-search">
+              <i data-lucide="search"></i>
+            </button>
+          </div>
+
+          <div class="wishlist_container">
+            <a href="pages/wishlist.html" aria-label="Wishlist" title="Wishlist">
+              <i data-lucide="heart"></i>
+            </a>
+          </div>
+
+          <div class="profile_container">
+            <a href="pages/profile.html" aria-label="My profile" title="My profile">
+              <i data-lucide="user"></i>
+            </a>
+          </div>
+
+          <div class="cart_container">
+            <button type="button" aria-label="Shopping cart">
+              <i data-lucide="shopping-cart"></i>
+            </button>
+          </div>
+        </div>
+
+        <button class="three_lines_menu_button" type="button" aria-label="Open menu" aria-expanded="false">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+
+      <form class="search_panel" id="site-search" role="search" hidden>
+        <input id="product-search" type="search" placeholder="Search fragrances…" aria-label="Search fragrances">
+        <p class="search_feedback" aria-live="polite"></p>
+      </form>
+
+      <nav class="mobile_hover_response_menu" aria-label="Mobile navigation">
+        <ul class="mobile_nav_list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="pages/shop.html">Shop</a></li>
+          <li><a href="pages/collection.html">Collections</a></li>
+          <li><a href="pages/about.html">About</a></li>
+          <li><a href="pages/contact.html">Contact</a></li>
+        </ul>
+
+        <div class="mobile_menu_actions">
+          <a href="#best-sellers-title">
+            <i data-lucide="heart"></i>
+            <span>Wishlist</span>
+          </a>
+          <a href="pages/profile.html">
+            <i data-lucide="user"></i>
+            <span>Profile</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>
